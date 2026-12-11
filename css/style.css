@@ -1557,13 +1557,31 @@ a:hover {
 }
 
 
-/* Keep Table Data Columns Cleanly on a Single Line (No Awkward Mid-Phrase Wrapping) */
-.table-wrap table td:not(:last-child) {
+/* Clean Full-Width Tables Without Horizontal Scrollbar */
+.table-wrap {
+  overflow-x: visible;
+}
+
+.table-wrap table {
+  width: 100%;
+  table-layout: auto;
+}
+
+.table-wrap table th {
+  white-space: nowrap;
+}
+
+.table-wrap table td {
+  white-space: normal;
+  word-break: break-word;
+}
+
+.table-wrap table td:first-child {
   white-space: nowrap;
 }
 
 .table-wrap table th,
 .table-wrap table td {
-  padding: 0.75rem 1rem;
+  padding: 0.7rem 0.8rem;
   vertical-align: middle;
 }
