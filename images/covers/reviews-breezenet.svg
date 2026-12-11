@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="微风网络 Breezenet 深度评测：套餐资费、线路架构与晚高峰测速报告">
+  <defs>
+    <linearGradient id="g_5eff3245" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_5eff3245)"/>
+  
+        <g opacity="0.32" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="490,298 540,262 590,263 645,182 700,198 755,147" stroke="#93c5fd" stroke-width="4"/>
+          <polyline points="490,333 550,312 610,303 665,247 720,248 755,207" stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="5 5"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#93c5fd" fill-opacity="0.2" stroke="#93c5fd" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#93c5fd" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">机场测评</text>
+  <text x="44" y="168" fill="#eff6ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">微风网络 Breezenet 深度评</text>
+  <text x="44" y="214" fill="#eff6ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">测：套餐资费、线路架构与晚高峰测速…</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#bfdbfe" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#bfdbfe" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">reviews-breezenet</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="IEPL 与 IPLC 专线架构：晚高峰实测指标解读">
+  <defs>
+    <linearGradient id="g_72f82d0d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_72f82d0d)"/>
+  
+        <g opacity="0.28" stroke="#93c5fd" stroke-width="2" fill="none">
+          <line x1="560" y1="134" x2="670" y2="204" />
+          <line x1="670" y1="204" x2="730" y2="129" />
+          <line x1="670" y1="204" x2="610" y2="314" />
+          <line x1="610" y1="314" x2="735" y2="296" />
+          <circle cx="560" cy="134" r="10" fill="#93c5fd" />
+          <circle cx="670" cy="204" r="14" fill="#22d3ee" />
+          <circle cx="730" cy="129" r="8" fill="#93c5fd" />
+          <circle cx="610" cy="314" r="11" fill="#93c5fd" />
+          <circle cx="735" cy="296" r="9" fill="#22d3ee" />
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#93c5fd" fill-opacity="0.2" stroke="#93c5fd" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#93c5fd" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#eff6ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">IEPL 与 IPLC 专线架构：晚</text>
+  <text x="44" y="214" fill="#eff6ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">高峰实测指标解读</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#bfdbfe" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#bfdbfe" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-014-iepl-iplc-line-peak-metrics</text>
+</svg>

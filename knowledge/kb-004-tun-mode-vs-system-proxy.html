@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TUN 虚拟网卡模式与系统代理有什么区别？何时必须开启 TUN | 知识库 - 机场节点知识库</title>
+    <meta name="description" content="对比系统代理（HTTP/SOCKS5）与 TUN 虚拟网卡在网络栈层级的差异，说明命令行、游戏与桌面应用无法走代理的解决方法。" />
+    <meta name="keywords" content="TUN模式,系统代理,虚拟网卡,Clash TUN,命令行代理" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/knowledge/kb-004-tun-mode-vs-system-proxy.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "TUN 虚拟网卡模式与系统代理有什么区别？何时必须开启 TUN",
+        "description": "对比系统代理（HTTP/SOCKS5）与 TUN 虚拟网卡在网络栈层级的差异，说明命令行、游戏与桌面应用无法走代理的解决方法。",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": { "@type": "Organization", "name": "机场节点知识库" }
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="index.html" aria-current="page">知识库</a>
+          <a href="../recommendations.html">机场推荐</a>
+          <a href="../rankings.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../tutorials/index.html">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">知识库</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li><li><a href="../search.html">站内搜索</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">知识库</a> / <strong>TUN 虚拟网卡模式与系统代理有什么区别？何时必须开启 TUN</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">知识库 · 客户端原理</span>
+              <h1>TUN 虚拟网卡模式与系统代理有什么区别？何时必须开启 TUN</h1>
+              <p class="paper-summary">对比系统代理（HTTP/SOCKS5）与 TUN 虚拟网卡在网络栈层级的差异，说明命令行、游戏与桌面应用无法走代理的解决方法。</p>
+              <div class="paper-meta"><span>发布：2026-12-11</span><span>分类：客户端原理</span><span>阅读：5 分钟</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/knowledge-kb-004-tun-mode-vs-system-proxy.svg" alt="TUN 虚拟网卡模式与系统代理有什么区别？何时必须开启 TUN 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <h2 id="sec-1">一、两者的工作层级差异</h2>
+              <p>系统代理仅在应用层写入 HTTP/SOCKS5 代理地址，需要应用程序主动读取系统设置；TUN 模式则在操作系统内核层创建虚拟网卡，接管全部 IP 层（TCP/UDP）数据包。</p>
+              <h2 id="sec-2">二、必须开启 TUN 模式的典型场景</h2>
+              <p>使用 Git、npm、Python pip、Docker、SSH 终端、外服游戏客户端或部分不遵循系统代理的 UWP/桌面应用时，开启 TUN 模式即可实现全局规则无缝接管。</p>
+              <h2 id="sec-3">三、性能与权限注意事项</h2>
+              <p>Windows 与 macOS 开启 TUN 需要管理员权限（服务模式）；日常仅使用浏览器上网时，保持系统代理即可获得更低的 CPU 占用。</p>
+              <h2 id="sec-4">四、延伸阅读与选型对照</h2>
+              <p>掌握上述基础原理后，可前往 <a href="../recommendations.html">2027机场推荐（15家汇总）</a> 或 <a href="../rankings.html">机场排行评分榜</a> 结合自身宽带环境对比方案，并参考 <a href="../tutorials/clash-mihomo-routing-dns-guide.html">客户端配置教程</a> 完成部署。</p>
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>机场节点知识库编辑整理（最近核验：2026-12-11）。
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="kb-003-dns-leak-and-fake-ip.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>什么是 DNS 泄露？Fake-IP 与 Redir-Host 两种模式对比</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回知识库</a>
+              <a href="kb-005-tcping-vs-icmp-ping-urltest.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>ICMP Ping、TCPing 与 URL-Test 延迟测速有什么区别？</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc">
+              <h2>本文目录</h2>
+              <ul class="side-list">
+                <li><a href="#sec-1">一、两者的工作层级差异</a></li>
+                <li><a href="#sec-2">二、必须开启 TUN 模式的典型场景</a></li>
+                <li><a href="#sec-3">三、性能与权限注意事项</a></li>
+                <li><a href="#sec-4">四、延伸阅读与选型对照</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回知识库</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

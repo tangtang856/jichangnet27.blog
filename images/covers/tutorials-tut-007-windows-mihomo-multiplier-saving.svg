@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Windows (Clash Verge / Mihomo)：节点倍率识别与省流量分流技巧">
+  <defs>
+    <linearGradient id="g_239bbb51" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_239bbb51)"/>
+  
+        <g opacity="0.32" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="490,304 540,256 590,269 645,176 700,204 755,141" stroke="#e879f9" stroke-width="4"/>
+          <polyline points="490,339 550,306 610,309 665,241 720,254 755,201" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="5 5"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#e879f9" fill-opacity="0.2" stroke="#e879f9" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#e879f9" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">使用教程</text>
+  <text x="44" y="168" fill="#faf5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">Windows (Clash Ver</text>
+  <text x="44" y="214" fill="#faf5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">ge / Mihomo)：节点倍率…</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#e879f9" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#e9d5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#e9d5ff" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">tutorials-tut-007-windows-mihomo-multiplier-saving</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="VLESS Reality 协议实战：稳定性优化与排错思路">
+  <defs>
+    <linearGradient id="g_fa71b910" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_fa71b910)"/>
+  
+        <g opacity="0.28" stroke="#38bdf8" stroke-width="2" fill="none">
+          <line x1="560" y1="103" x2="670" y2="173" />
+          <line x1="670" y1="173" x2="730" y2="98" />
+          <line x1="670" y1="173" x2="610" y2="283" />
+          <line x1="610" y1="283" x2="735" y2="327" />
+          <circle cx="560" cy="103" r="10" fill="#38bdf8" />
+          <circle cx="670" cy="173" r="14" fill="#818cf8" />
+          <circle cx="730" cy="98" r="8" fill="#38bdf8" />
+          <circle cx="610" cy="283" r="11" fill="#38bdf8" />
+          <circle cx="735" cy="327" r="9" fill="#818cf8" />
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#38bdf8" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">VLESS Reality 协议实战</text>
+  <text x="44" y="214" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">：稳定性优化与排错思路</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#cbd5e1" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#cbd5e1" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-038-vless-reality-troubleshooting</text>
+</svg>

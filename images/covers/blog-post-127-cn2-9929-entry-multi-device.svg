@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="优质入口与普通入口对比：多设备并发与家庭共享">
+  <defs>
+    <linearGradient id="g_24330f2d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_24330f2d)"/>
+  
+        <g opacity="0.24" fill="none" stroke="#93c5fd">
+          <circle cx="652" cy="222" r="177" stroke-width="1.5" stroke-dasharray="6 6"/>
+          <circle cx="652" cy="222" r="132" stroke-width="2"/>
+          <circle cx="652" cy="222" r="38" stroke-width="2.5" stroke="#22d3ee"/>
+          <circle cx="652" cy="222" r="8" fill="#93c5fd"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#93c5fd" fill-opacity="0.2" stroke="#93c5fd" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#93c5fd" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#eff6ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">优质入口与普通入口对比：多设备并发与</text>
+  <text x="44" y="214" fill="#eff6ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">家庭共享</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#bfdbfe" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#bfdbfe" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-127-cn2-9929-entry-multi-device</text>
+</svg>

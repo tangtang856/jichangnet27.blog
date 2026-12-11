@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="节点网络趋势分析与专题博客文章示意图">
+  <rect width="800" height="450" fill="#f8fafc"/>
+  <rect x="60" y="60" width="680" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="100" y="125" fill="#0f172a" font-family="sans-serif" font-size="28" font-weight="700">博客文章 · 专题观察</text>
+  <rect x="100" y="165" width="600" height="48" rx="8" fill="#f1f5f9"/>
+  <text x="120" y="196" fill="#334155" font-family="sans-serif" font-size="17">2027 节点协议演进与传输效率趋势</text>
+  <rect x="100" y="230" width="600" height="48" rx="8" fill="#f1f5f9"/>
+  <text x="120" y="261" fill="#334155" font-family="sans-serif" font-size="17">中转线路成本结构与服务可持续性观察</text>
+  <rect x="100" y="295" width="600" height="48" rx="8" fill="#f1f5f9"/>
+  <text x="120" y="326" fill="#334155" font-family="sans-serif" font-size="17">跨平台客户端生态更新记录</text>
+</svg>

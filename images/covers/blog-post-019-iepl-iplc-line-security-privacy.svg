@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="IEPL 与 IPLC 专线架构：安全合规与隐私保护要点">
+  <defs>
+    <linearGradient id="g_e459e7b2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_e459e7b2)"/>
+  
+        <g opacity="0.28" fill="#4ade80">
+          <circle cx="497" cy="110" r="6"/><circle cx="547" cy="110" r="4"/><circle cx="597" cy="110" r="8" fill="#a3e635"/><circle cx="647" cy="110" r="5"/>
+          <circle cx="497" cy="170" r="4"/><circle cx="547" cy="170" r="9" fill="#a3e635"/><circle cx="597" cy="170" r="5"/><circle cx="647" cy="170" r="7"/>
+          <circle cx="497" cy="230" r="7"/><circle cx="547" cy="230" r="5"/><circle cx="597" cy="230" r="6"/><circle cx="647" cy="230" r="9" fill="#a3e635"/>
+          <circle cx="497" cy="290" r="5"/><circle cx="547" cy="290" r="7"/><circle cx="597" cy="290" r="4"/><circle cx="647" cy="290" r="6"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#4ade80" fill-opacity="0.2" stroke="#4ade80" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#4ade80" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#f0fdf4" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">IEPL 与 IPLC 专线架构：安</text>
+  <text x="44" y="214" fill="#f0fdf4" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">全合规与隐私保护要点</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#bbf7d0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#bbf7d0" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-019-iepl-iplc-line-security-privacy</text>
+</svg>

@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>使用教程（共 81 篇）— 客户端配置、分流规则与排错 | 机场节点知识库</title>
+    <meta name="description" content="汇集 81 篇覆盖 Windows、macOS、Android、iOS、Linux 与软路由的订阅配置、DNS 防泄露与排错使用教程。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/tutorials/" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航"><a href="../index.html">首页</a><a href="../knowledge/index.html">知识库</a><a href="../recommendations.html">机场推荐</a><a href="../rankings.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="index.html" aria-current="page">使用教程</a><a href="../blog/index.html">博客文章</a></nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">使用教程</a></li><li><a href="../recommendations.html">机场推荐</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <strong>使用教程</strong></div>
+        <header class="banner-head">
+          <span class="pill">实操步骤 · 共 81 篇</span>
+          <h1>使用教程：全平台订阅配置、分流规则与排错指南</h1>
+          <p>覆盖 Windows、macOS、Android、iOS、Linux 与 OpenWrt 等 8 大平台共 81 篇实操指南。</p>
+        </header>
+        
+        <div id="filter-bar" class="filter-bar" role="group" aria-label="分类筛选">
+          <button type="button" class="filter-btn is-active" data-filter="all">全部教程 (81)</button>
+          <button type="button" class="filter-btn" data-filter="Windows">Windows</button>
+          <button type="button" class="filter-btn" data-filter="macOS">macOS</button>
+          <button type="button" class="filter-btn" data-filter="Android">Android</button>
+          <button type="button" class="filter-btn" data-filter="iOS">iOS</button>
+          <button type="button" class="filter-btn" data-filter="Linux">Linux</button>
+          <button type="button" class="filter-btn" data-filter="OpenWrt">OpenWrt</button>
+          <button type="button" class="filter-btn" data-filter="Router">路由器</button>
+          <button type="button" class="filter-btn" data-filter="入门">入门</button>
+          <button type="button" class="filter-btn" data-filter="排错">排错</button>
+        </div>
+        <div class="portal-grid-3" id="filter-grid">
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows / macOS / Android · 入门</span><span>#精选</span></div>
+            <h3><a href="clash-mihomo-routing-dns-guide.html">Clash / Mihomo 核心分流规则与 DNS 防泄露基础配置教程</a></h3>
+            <p>手把手说明如何正确导入机场订阅、配置国内外分流规则、开启 Fake-IP DNS 防泄露，以及常见连通性排错步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="clash-mihomo-routing-dns-guide.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 入门</span><span>#001</span></div>
+            <h3><a href="tut-001-windows-mihomo-import-subscription.html">Windows (Clash Verge / Mihomo)：订阅链接导入与定时更新设置</a></h3>
+            <p>面向 Windows 用户的 订阅链接导入与定时更新设置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-001-windows-mihomo-import-subscription.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 入门</span><span>#002</span></div>
+            <h3><a href="tut-002-windows-mihomo-rule-routing.html">Windows (Clash Verge / Mihomo)：Rule 规则分流与国内外直连配置</a></h3>
+            <p>面向 Windows 用户的 Rule 规则分流与国内外直连配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-002-windows-mihomo-rule-routing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 进阶</span><span>#003</span></div>
+            <h3><a href="tut-003-windows-mihomo-dns-leak-fix.html">Windows (Clash Verge / Mihomo)：Fake-IP 与 DNS 防泄露基础配置</a></h3>
+            <p>面向 Windows 用户的 Fake-IP 与 DNS 防泄露基础配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-003-windows-mihomo-dns-leak-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 进阶</span><span>#004</span></div>
+            <h3><a href="tut-004-windows-mihomo-tun-mode.html">Windows (Clash Verge / Mihomo)：TUN 虚拟网卡模式开启与接管</a></h3>
+            <p>面向 Windows 用户的 TUN 虚拟网卡模式开启与接管 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-004-windows-mihomo-tun-mode.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 进阶</span><span>#005</span></div>
+            <h3><a href="tut-005-windows-mihomo-streaming-ai-group.html">Windows (Clash Verge / Mihomo)：流媒体与 AI 服务专属策略组绑定</a></h3>
+            <p>面向 Windows 用户的 流媒体与 AI 服务专属策略组绑定 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-005-windows-mihomo-streaming-ai-group.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 进阶</span><span>#006</span></div>
+            <h3><a href="tut-006-windows-mihomo-url-test-failover.html">Windows (Clash Verge / Mihomo)：延迟测速与自动故障切换配置</a></h3>
+            <p>面向 Windows 用户的 延迟测速与自动故障切换配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-006-windows-mihomo-url-test-failover.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 入门</span><span>#007</span></div>
+            <h3><a href="tut-007-windows-mihomo-multiplier-saving.html">Windows (Clash Verge / Mihomo)：节点倍率识别与省流量分流技巧</a></h3>
+            <p>面向 Windows 用户的 节点倍率识别与省流量分流技巧 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-007-windows-mihomo-multiplier-saving.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 排错</span><span>#008</span></div>
+            <h3><a href="tut-008-windows-mihomo-timeout-tls-fix.html">Windows (Clash Verge / Mihomo)：常见连接超时与 TLS 握手失败排查</a></h3>
+            <p>面向 Windows 用户的 常见连接超时与 TLS 握手失败排查 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-008-windows-mihomo-timeout-tls-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 进阶</span><span>#009</span></div>
+            <h3><a href="tut-009-windows-mihomo-lan-sharing.html">Windows (Clash Verge / Mihomo)：局域网共享代理与多设备协同</a></h3>
+            <p>面向 Windows 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-009-windows-mihomo-lan-sharing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Windows · 入门</span><span>#010</span></div>
+            <h3><a href="tut-010-windows-mihomo-backup-restore.html">Windows (Clash Verge / Mihomo)：配置文件本地备份与规则迁移恢复</a></h3>
+            <p>面向 Windows 用户的 配置文件本地备份与规则迁移恢复 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-010-windows-mihomo-backup-restore.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 入门</span><span>#011</span></div>
+            <h3><a href="tut-011-macos-clashx-import-subscription.html">macOS (ClashX Meta / Mihomo)：订阅链接导入与定时更新设置</a></h3>
+            <p>面向 macOS 用户的 订阅链接导入与定时更新设置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-011-macos-clashx-import-subscription.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 入门</span><span>#012</span></div>
+            <h3><a href="tut-012-macos-clashx-rule-routing.html">macOS (ClashX Meta / Mihomo)：Rule 规则分流与国内外直连配置</a></h3>
+            <p>面向 macOS 用户的 Rule 规则分流与国内外直连配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-012-macos-clashx-rule-routing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 进阶</span><span>#013</span></div>
+            <h3><a href="tut-013-macos-clashx-dns-leak-fix.html">macOS (ClashX Meta / Mihomo)：Fake-IP 与 DNS 防泄露基础配置</a></h3>
+            <p>面向 macOS 用户的 Fake-IP 与 DNS 防泄露基础配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-013-macos-clashx-dns-leak-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 进阶</span><span>#014</span></div>
+            <h3><a href="tut-014-macos-clashx-tun-mode.html">macOS (ClashX Meta / Mihomo)：TUN 虚拟网卡模式开启与接管</a></h3>
+            <p>面向 macOS 用户的 TUN 虚拟网卡模式开启与接管 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-014-macos-clashx-tun-mode.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 进阶</span><span>#015</span></div>
+            <h3><a href="tut-015-macos-clashx-streaming-ai-group.html">macOS (ClashX Meta / Mihomo)：流媒体与 AI 服务专属策略组绑定</a></h3>
+            <p>面向 macOS 用户的 流媒体与 AI 服务专属策略组绑定 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-015-macos-clashx-streaming-ai-group.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 进阶</span><span>#016</span></div>
+            <h3><a href="tut-016-macos-clashx-url-test-failover.html">macOS (ClashX Meta / Mihomo)：延迟测速与自动故障切换配置</a></h3>
+            <p>面向 macOS 用户的 延迟测速与自动故障切换配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-016-macos-clashx-url-test-failover.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 入门</span><span>#017</span></div>
+            <h3><a href="tut-017-macos-clashx-multiplier-saving.html">macOS (ClashX Meta / Mihomo)：节点倍率识别与省流量分流技巧</a></h3>
+            <p>面向 macOS 用户的 节点倍率识别与省流量分流技巧 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-017-macos-clashx-multiplier-saving.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 排错</span><span>#018</span></div>
+            <h3><a href="tut-018-macos-clashx-timeout-tls-fix.html">macOS (ClashX Meta / Mihomo)：常见连接超时与 TLS 握手失败排查</a></h3>
+            <p>面向 macOS 用户的 常见连接超时与 TLS 握手失败排查 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-018-macos-clashx-timeout-tls-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 进阶</span><span>#019</span></div>
+            <h3><a href="tut-019-macos-clashx-lan-sharing.html">macOS (ClashX Meta / Mihomo)：局域网共享代理与多设备协同</a></h3>
+            <p>面向 macOS 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-019-macos-clashx-lan-sharing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">macOS · 入门</span><span>#020</span></div>
+            <h3><a href="tut-020-macos-clashx-backup-restore.html">macOS (ClashX Meta / Mihomo)：配置文件本地备份与规则迁移恢复</a></h3>
+            <p>面向 macOS 用户的 配置文件本地备份与规则迁移恢复 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-020-macos-clashx-backup-restore.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 入门</span><span>#021</span></div>
+            <h3><a href="tut-021-android-clash-import-subscription.html">Android (Clash Meta / v2rayNG)：订阅链接导入与定时更新设置</a></h3>
+            <p>面向 Android 用户的 订阅链接导入与定时更新设置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-021-android-clash-import-subscription.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 入门</span><span>#022</span></div>
+            <h3><a href="tut-022-android-clash-rule-routing.html">Android (Clash Meta / v2rayNG)：Rule 规则分流与国内外直连配置</a></h3>
+            <p>面向 Android 用户的 Rule 规则分流与国内外直连配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-022-android-clash-rule-routing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 进阶</span><span>#023</span></div>
+            <h3><a href="tut-023-android-clash-dns-leak-fix.html">Android (Clash Meta / v2rayNG)：Fake-IP 与 DNS 防泄露基础配置</a></h3>
+            <p>面向 Android 用户的 Fake-IP 与 DNS 防泄露基础配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-023-android-clash-dns-leak-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 进阶</span><span>#024</span></div>
+            <h3><a href="tut-024-android-clash-tun-mode.html">Android (Clash Meta / v2rayNG)：TUN 虚拟网卡模式开启与接管</a></h3>
+            <p>面向 Android 用户的 TUN 虚拟网卡模式开启与接管 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-024-android-clash-tun-mode.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 进阶</span><span>#025</span></div>
+            <h3><a href="tut-025-android-clash-streaming-ai-group.html">Android (Clash Meta / v2rayNG)：流媒体与 AI 服务专属策略组绑定</a></h3>
+            <p>面向 Android 用户的 流媒体与 AI 服务专属策略组绑定 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-025-android-clash-streaming-ai-group.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 进阶</span><span>#026</span></div>
+            <h3><a href="tut-026-android-clash-url-test-failover.html">Android (Clash Meta / v2rayNG)：延迟测速与自动故障切换配置</a></h3>
+            <p>面向 Android 用户的 延迟测速与自动故障切换配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-026-android-clash-url-test-failover.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 入门</span><span>#027</span></div>
+            <h3><a href="tut-027-android-clash-multiplier-saving.html">Android (Clash Meta / v2rayNG)：节点倍率识别与省流量分流技巧</a></h3>
+            <p>面向 Android 用户的 节点倍率识别与省流量分流技巧 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-027-android-clash-multiplier-saving.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 排错</span><span>#028</span></div>
+            <h3><a href="tut-028-android-clash-timeout-tls-fix.html">Android (Clash Meta / v2rayNG)：常见连接超时与 TLS 握手失败排查</a></h3>
+            <p>面向 Android 用户的 常见连接超时与 TLS 握手失败排查 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-028-android-clash-timeout-tls-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 进阶</span><span>#029</span></div>
+            <h3><a href="tut-029-android-clash-lan-sharing.html">Android (Clash Meta / v2rayNG)：局域网共享代理与多设备协同</a></h3>
+            <p>面向 Android 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-029-android-clash-lan-sharing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Android · 入门</span><span>#030</span></div>
+            <h3><a href="tut-030-android-clash-backup-restore.html">Android (Clash Meta / v2rayNG)：配置文件本地备份与规则迁移恢复</a></h3>
+            <p>面向 Android 用户的 配置文件本地备份与规则迁移恢复 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-030-android-clash-backup-restore.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 入门</span><span>#031</span></div>
+            <h3><a href="tut-031-ios-shadowrocket-import-subscription.html">iOS (Shadowrocket / Stash)：订阅链接导入与定时更新设置</a></h3>
+            <p>面向 iOS 用户的 订阅链接导入与定时更新设置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-031-ios-shadowrocket-import-subscription.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 入门</span><span>#032</span></div>
+            <h3><a href="tut-032-ios-shadowrocket-rule-routing.html">iOS (Shadowrocket / Stash)：Rule 规则分流与国内外直连配置</a></h3>
+            <p>面向 iOS 用户的 Rule 规则分流与国内外直连配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-032-ios-shadowrocket-rule-routing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 进阶</span><span>#033</span></div>
+            <h3><a href="tut-033-ios-shadowrocket-dns-leak-fix.html">iOS (Shadowrocket / Stash)：Fake-IP 与 DNS 防泄露基础配置</a></h3>
+            <p>面向 iOS 用户的 Fake-IP 与 DNS 防泄露基础配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-033-ios-shadowrocket-dns-leak-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 进阶</span><span>#034</span></div>
+            <h3><a href="tut-034-ios-shadowrocket-tun-mode.html">iOS (Shadowrocket / Stash)：TUN 虚拟网卡模式开启与接管</a></h3>
+            <p>面向 iOS 用户的 TUN 虚拟网卡模式开启与接管 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-034-ios-shadowrocket-tun-mode.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 进阶</span><span>#035</span></div>
+            <h3><a href="tut-035-ios-shadowrocket-streaming-ai-group.html">iOS (Shadowrocket / Stash)：流媒体与 AI 服务专属策略组绑定</a></h3>
+            <p>面向 iOS 用户的 流媒体与 AI 服务专属策略组绑定 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-035-ios-shadowrocket-streaming-ai-group.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 进阶</span><span>#036</span></div>
+            <h3><a href="tut-036-ios-shadowrocket-url-test-failover.html">iOS (Shadowrocket / Stash)：延迟测速与自动故障切换配置</a></h3>
+            <p>面向 iOS 用户的 延迟测速与自动故障切换配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-036-ios-shadowrocket-url-test-failover.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 入门</span><span>#037</span></div>
+            <h3><a href="tut-037-ios-shadowrocket-multiplier-saving.html">iOS (Shadowrocket / Stash)：节点倍率识别与省流量分流技巧</a></h3>
+            <p>面向 iOS 用户的 节点倍率识别与省流量分流技巧 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-037-ios-shadowrocket-multiplier-saving.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 排错</span><span>#038</span></div>
+            <h3><a href="tut-038-ios-shadowrocket-timeout-tls-fix.html">iOS (Shadowrocket / Stash)：常见连接超时与 TLS 握手失败排查</a></h3>
+            <p>面向 iOS 用户的 常见连接超时与 TLS 握手失败排查 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-038-ios-shadowrocket-timeout-tls-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 进阶</span><span>#039</span></div>
+            <h3><a href="tut-039-ios-shadowrocket-lan-sharing.html">iOS (Shadowrocket / Stash)：局域网共享代理与多设备协同</a></h3>
+            <p>面向 iOS 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-039-ios-shadowrocket-lan-sharing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">iOS · 入门</span><span>#040</span></div>
+            <h3><a href="tut-040-ios-shadowrocket-backup-restore.html">iOS (Shadowrocket / Stash)：配置文件本地备份与规则迁移恢复</a></h3>
+            <p>面向 iOS 用户的 配置文件本地备份与规则迁移恢复 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-040-ios-shadowrocket-backup-restore.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 入门</span><span>#041</span></div>
+            <h3><a href="tut-041-linux-singbox-import-subscription.html">Linux 桌面与终端 (sing-box)：订阅链接导入与定时更新设置</a></h3>
+            <p>面向 Linux 用户的 订阅链接导入与定时更新设置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-041-linux-singbox-import-subscription.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 入门</span><span>#042</span></div>
+            <h3><a href="tut-042-linux-singbox-rule-routing.html">Linux 桌面与终端 (sing-box)：Rule 规则分流与国内外直连配置</a></h3>
+            <p>面向 Linux 用户的 Rule 规则分流与国内外直连配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-042-linux-singbox-rule-routing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 进阶</span><span>#043</span></div>
+            <h3><a href="tut-043-linux-singbox-dns-leak-fix.html">Linux 桌面与终端 (sing-box)：Fake-IP 与 DNS 防泄露基础配置</a></h3>
+            <p>面向 Linux 用户的 Fake-IP 与 DNS 防泄露基础配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-043-linux-singbox-dns-leak-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 进阶</span><span>#044</span></div>
+            <h3><a href="tut-044-linux-singbox-tun-mode.html">Linux 桌面与终端 (sing-box)：TUN 虚拟网卡模式开启与接管</a></h3>
+            <p>面向 Linux 用户的 TUN 虚拟网卡模式开启与接管 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-044-linux-singbox-tun-mode.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 进阶</span><span>#045</span></div>
+            <h3><a href="tut-045-linux-singbox-streaming-ai-group.html">Linux 桌面与终端 (sing-box)：流媒体与 AI 服务专属策略组绑定</a></h3>
+            <p>面向 Linux 用户的 流媒体与 AI 服务专属策略组绑定 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-045-linux-singbox-streaming-ai-group.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 进阶</span><span>#046</span></div>
+            <h3><a href="tut-046-linux-singbox-url-test-failover.html">Linux 桌面与终端 (sing-box)：延迟测速与自动故障切换配置</a></h3>
+            <p>面向 Linux 用户的 延迟测速与自动故障切换配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-046-linux-singbox-url-test-failover.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 入门</span><span>#047</span></div>
+            <h3><a href="tut-047-linux-singbox-multiplier-saving.html">Linux 桌面与终端 (sing-box)：节点倍率识别与省流量分流技巧</a></h3>
+            <p>面向 Linux 用户的 节点倍率识别与省流量分流技巧 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-047-linux-singbox-multiplier-saving.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 排错</span><span>#048</span></div>
+            <h3><a href="tut-048-linux-singbox-timeout-tls-fix.html">Linux 桌面与终端 (sing-box)：常见连接超时与 TLS 握手失败排查</a></h3>
+            <p>面向 Linux 用户的 常见连接超时与 TLS 握手失败排查 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-048-linux-singbox-timeout-tls-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 进阶</span><span>#049</span></div>
+            <h3><a href="tut-049-linux-singbox-lan-sharing.html">Linux 桌面与终端 (sing-box)：局域网共享代理与多设备协同</a></h3>
+            <p>面向 Linux 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-049-linux-singbox-lan-sharing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Linux · 入门</span><span>#050</span></div>
+            <h3><a href="tut-050-linux-singbox-backup-restore.html">Linux 桌面与终端 (sing-box)：配置文件本地备份与规则迁移恢复</a></h3>
+            <p>面向 Linux 用户的 配置文件本地备份与规则迁移恢复 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-050-linux-singbox-backup-restore.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 入门</span><span>#051</span></div>
+            <h3><a href="tut-051-openwrt-openclash-import-subscription.html">OpenWrt 软路由 (OpenClash)：订阅链接导入与定时更新设置</a></h3>
+            <p>面向 OpenWrt 用户的 订阅链接导入与定时更新设置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-051-openwrt-openclash-import-subscription.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 入门</span><span>#052</span></div>
+            <h3><a href="tut-052-openwrt-openclash-rule-routing.html">OpenWrt 软路由 (OpenClash)：Rule 规则分流与国内外直连配置</a></h3>
+            <p>面向 OpenWrt 用户的 Rule 规则分流与国内外直连配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-052-openwrt-openclash-rule-routing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 进阶</span><span>#053</span></div>
+            <h3><a href="tut-053-openwrt-openclash-dns-leak-fix.html">OpenWrt 软路由 (OpenClash)：Fake-IP 与 DNS 防泄露基础配置</a></h3>
+            <p>面向 OpenWrt 用户的 Fake-IP 与 DNS 防泄露基础配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-053-openwrt-openclash-dns-leak-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 进阶</span><span>#054</span></div>
+            <h3><a href="tut-054-openwrt-openclash-tun-mode.html">OpenWrt 软路由 (OpenClash)：TUN 虚拟网卡模式开启与接管</a></h3>
+            <p>面向 OpenWrt 用户的 TUN 虚拟网卡模式开启与接管 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-054-openwrt-openclash-tun-mode.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 进阶</span><span>#055</span></div>
+            <h3><a href="tut-055-openwrt-openclash-streaming-ai-group.html">OpenWrt 软路由 (OpenClash)：流媒体与 AI 服务专属策略组绑定</a></h3>
+            <p>面向 OpenWrt 用户的 流媒体与 AI 服务专属策略组绑定 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-055-openwrt-openclash-streaming-ai-group.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 进阶</span><span>#056</span></div>
+            <h3><a href="tut-056-openwrt-openclash-url-test-failover.html">OpenWrt 软路由 (OpenClash)：延迟测速与自动故障切换配置</a></h3>
+            <p>面向 OpenWrt 用户的 延迟测速与自动故障切换配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-056-openwrt-openclash-url-test-failover.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 入门</span><span>#057</span></div>
+            <h3><a href="tut-057-openwrt-openclash-multiplier-saving.html">OpenWrt 软路由 (OpenClash)：节点倍率识别与省流量分流技巧</a></h3>
+            <p>面向 OpenWrt 用户的 节点倍率识别与省流量分流技巧 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-057-openwrt-openclash-multiplier-saving.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 排错</span><span>#058</span></div>
+            <h3><a href="tut-058-openwrt-openclash-timeout-tls-fix.html">OpenWrt 软路由 (OpenClash)：常见连接超时与 TLS 握手失败排查</a></h3>
+            <p>面向 OpenWrt 用户的 常见连接超时与 TLS 握手失败排查 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-058-openwrt-openclash-timeout-tls-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 进阶</span><span>#059</span></div>
+            <h3><a href="tut-059-openwrt-openclash-lan-sharing.html">OpenWrt 软路由 (OpenClash)：局域网共享代理与多设备协同</a></h3>
+            <p>面向 OpenWrt 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-059-openwrt-openclash-lan-sharing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">OpenWrt · 入门</span><span>#060</span></div>
+            <h3><a href="tut-060-openwrt-openclash-backup-restore.html">OpenWrt 软路由 (OpenClash)：配置文件本地备份与规则迁移恢复</a></h3>
+            <p>面向 OpenWrt 用户的 配置文件本地备份与规则迁移恢复 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-060-openwrt-openclash-backup-restore.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 入门</span><span>#061</span></div>
+            <h3><a href="tut-061-router-passwall-import-subscription.html">路由器固件 (PassWall / Merlin)：订阅链接导入与定时更新设置</a></h3>
+            <p>面向 Router 用户的 订阅链接导入与定时更新设置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-061-router-passwall-import-subscription.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 入门</span><span>#062</span></div>
+            <h3><a href="tut-062-router-passwall-rule-routing.html">路由器固件 (PassWall / Merlin)：Rule 规则分流与国内外直连配置</a></h3>
+            <p>面向 Router 用户的 Rule 规则分流与国内外直连配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-062-router-passwall-rule-routing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 进阶</span><span>#063</span></div>
+            <h3><a href="tut-063-router-passwall-dns-leak-fix.html">路由器固件 (PassWall / Merlin)：Fake-IP 与 DNS 防泄露基础配置</a></h3>
+            <p>面向 Router 用户的 Fake-IP 与 DNS 防泄露基础配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-063-router-passwall-dns-leak-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 进阶</span><span>#064</span></div>
+            <h3><a href="tut-064-router-passwall-tun-mode.html">路由器固件 (PassWall / Merlin)：TUN 虚拟网卡模式开启与接管</a></h3>
+            <p>面向 Router 用户的 TUN 虚拟网卡模式开启与接管 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-064-router-passwall-tun-mode.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 进阶</span><span>#065</span></div>
+            <h3><a href="tut-065-router-passwall-streaming-ai-group.html">路由器固件 (PassWall / Merlin)：流媒体与 AI 服务专属策略组绑定</a></h3>
+            <p>面向 Router 用户的 流媒体与 AI 服务专属策略组绑定 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-065-router-passwall-streaming-ai-group.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 进阶</span><span>#066</span></div>
+            <h3><a href="tut-066-router-passwall-url-test-failover.html">路由器固件 (PassWall / Merlin)：延迟测速与自动故障切换配置</a></h3>
+            <p>面向 Router 用户的 延迟测速与自动故障切换配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-066-router-passwall-url-test-failover.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 入门</span><span>#067</span></div>
+            <h3><a href="tut-067-router-passwall-multiplier-saving.html">路由器固件 (PassWall / Merlin)：节点倍率识别与省流量分流技巧</a></h3>
+            <p>面向 Router 用户的 节点倍率识别与省流量分流技巧 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-067-router-passwall-multiplier-saving.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 排错</span><span>#068</span></div>
+            <h3><a href="tut-068-router-passwall-timeout-tls-fix.html">路由器固件 (PassWall / Merlin)：常见连接超时与 TLS 握手失败排查</a></h3>
+            <p>面向 Router 用户的 常见连接超时与 TLS 握手失败排查 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-068-router-passwall-timeout-tls-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 进阶</span><span>#069</span></div>
+            <h3><a href="tut-069-router-passwall-lan-sharing.html">路由器固件 (PassWall / Merlin)：局域网共享代理与多设备协同</a></h3>
+            <p>面向 Router 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-069-router-passwall-lan-sharing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Router · 入门</span><span>#070</span></div>
+            <h3><a href="tut-070-router-passwall-backup-restore.html">路由器固件 (PassWall / Merlin)：配置文件本地备份与规则迁移恢复</a></h3>
+            <p>面向 Router 用户的 配置文件本地备份与规则迁移恢复 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-070-router-passwall-backup-restore.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 入门</span><span>#071</span></div>
+            <h3><a href="tut-071-browser-terminal-import-subscription.html">浏览器与终端代理 (Git / CLI)：订阅链接导入与定时更新设置</a></h3>
+            <p>面向 Cross-Platform 用户的 订阅链接导入与定时更新设置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-071-browser-terminal-import-subscription.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 入门</span><span>#072</span></div>
+            <h3><a href="tut-072-browser-terminal-rule-routing.html">浏览器与终端代理 (Git / CLI)：Rule 规则分流与国内外直连配置</a></h3>
+            <p>面向 Cross-Platform 用户的 Rule 规则分流与国内外直连配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-072-browser-terminal-rule-routing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 进阶</span><span>#073</span></div>
+            <h3><a href="tut-073-browser-terminal-dns-leak-fix.html">浏览器与终端代理 (Git / CLI)：Fake-IP 与 DNS 防泄露基础配置</a></h3>
+            <p>面向 Cross-Platform 用户的 Fake-IP 与 DNS 防泄露基础配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-073-browser-terminal-dns-leak-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 进阶</span><span>#074</span></div>
+            <h3><a href="tut-074-browser-terminal-tun-mode.html">浏览器与终端代理 (Git / CLI)：TUN 虚拟网卡模式开启与接管</a></h3>
+            <p>面向 Cross-Platform 用户的 TUN 虚拟网卡模式开启与接管 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-074-browser-terminal-tun-mode.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 进阶</span><span>#075</span></div>
+            <h3><a href="tut-075-browser-terminal-streaming-ai-group.html">浏览器与终端代理 (Git / CLI)：流媒体与 AI 服务专属策略组绑定</a></h3>
+            <p>面向 Cross-Platform 用户的 流媒体与 AI 服务专属策略组绑定 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-075-browser-terminal-streaming-ai-group.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 进阶</span><span>#076</span></div>
+            <h3><a href="tut-076-browser-terminal-url-test-failover.html">浏览器与终端代理 (Git / CLI)：延迟测速与自动故障切换配置</a></h3>
+            <p>面向 Cross-Platform 用户的 延迟测速与自动故障切换配置 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-076-browser-terminal-url-test-failover.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 入门</span><span>#077</span></div>
+            <h3><a href="tut-077-browser-terminal-multiplier-saving.html">浏览器与终端代理 (Git / CLI)：节点倍率识别与省流量分流技巧</a></h3>
+            <p>面向 Cross-Platform 用户的 节点倍率识别与省流量分流技巧 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-077-browser-terminal-multiplier-saving.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 排错</span><span>#078</span></div>
+            <h3><a href="tut-078-browser-terminal-timeout-tls-fix.html">浏览器与终端代理 (Git / CLI)：常见连接超时与 TLS 握手失败排查</a></h3>
+            <p>面向 Cross-Platform 用户的 常见连接超时与 TLS 握手失败排查 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-078-browser-terminal-timeout-tls-fix.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 进阶</span><span>#079</span></div>
+            <h3><a href="tut-079-browser-terminal-lan-sharing.html">浏览器与终端代理 (Git / CLI)：局域网共享代理与多设备协同</a></h3>
+            <p>面向 Cross-Platform 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-079-browser-terminal-lan-sharing.html">查看教程 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">Cross-Platform · 入门</span><span>#080</span></div>
+            <h3><a href="tut-080-browser-terminal-backup-restore.html">浏览器与终端代理 (Git / CLI)：配置文件本地备份与规则迁移恢复</a></h3>
+            <p>面向 Cross-Platform 用户的 配置文件本地备份与规则迁移恢复 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="tut-080-browser-terminal-backup-restore.html">查看教程 →</a></div>
+          </article>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="../index.html" style="color:#cbd5e1;">返回首页</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+    <script>
+      (function () {
+        var bar = document.getElementById('filter-bar');
+        var grid = document.getElementById('filter-grid');
+        if (!bar || !grid) return;
+        var cards = grid.querySelectorAll('.p-card');
+        bar.addEventListener('click', function (e) {
+          var btn = e.target.closest('.filter-btn');
+          if (!btn) return;
+          bar.querySelectorAll('.filter-btn').forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          var key = btn.getAttribute('data-filter');
+          cards.forEach(function (card) {
+            if (key === 'all') {
+              card.style.display = '';
+              return;
+            }
+            var text = card.querySelector('.pill') ? card.querySelector('.pill').textContent : '';
+            card.style.display = text.indexOf(key) !== -1 ? '' : 'none';
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

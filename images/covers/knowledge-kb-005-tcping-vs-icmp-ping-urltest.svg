@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="ICMP Ping、TCPing 与 URL-Test 延迟测速有什么区别？">
+  <defs>
+    <linearGradient id="g_444a6aa2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_444a6aa2)"/>
+  
+        <g opacity="0.25" fill="none" stroke="#a78bfa" stroke-width="2">
+          <polygon points="643,90 743,155 643,220 543,155"/>
+          <polygon points="643,150 743,215 643,280 543,215" stroke="#f472b6"/>
+          <polygon points="643,210 743,275 643,340 543,275"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#a78bfa" fill-opacity="0.2" stroke="#a78bfa" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#a78bfa" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">知识库</text>
+  <text x="44" y="168" fill="#f5f3ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">ICMP Ping、TCPing 与</text>
+  <text x="44" y="214" fill="#f5f3ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700"> URL-Test 延迟测速有什么…</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#ddd6fe" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#ddd6fe" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">knowledge-kb-005-tcping-vs-icmp-ping-urltest</text>
+</svg>

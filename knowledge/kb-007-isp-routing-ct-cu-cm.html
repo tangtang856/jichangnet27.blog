@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>电信 163 / CN2 GIA、联通 4837 / 9929 与移动 CMI 线路详解 | 知识库 - 机场节点知识库</title>
+    <meta name="description" content="一文理清国内三大运营商常见跨境骨干网代号（163、CN2 GIA、4837、9929、CMI）的路由优先级与晚高峰拥塞差异。" />
+    <meta name="keywords" content="CN2 GIA,联通9929,移动CMI,电信163,三网路由" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/knowledge/kb-007-isp-routing-ct-cu-cm.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "电信 163 / CN2 GIA、联通 4837 / 9929 与移动 CMI 线路详解",
+        "description": "一文理清国内三大运营商常见跨境骨干网代号（163、CN2 GIA、4837、9929、CMI）的路由优先级与晚高峰拥塞差异。",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": { "@type": "Organization", "name": "机场节点知识库" }
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="index.html" aria-current="page">知识库</a>
+          <a href="../recommendations.html">机场推荐</a>
+          <a href="../rankings.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../tutorials/index.html">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">知识库</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li><li><a href="../search.html">站内搜索</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">知识库</a> / <strong>电信 163 / CN2 GIA、联通 4837 / 9929 与移动 CMI 线路详解</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">知识库 · 三网路由</span>
+              <h1>电信 163 / CN2 GIA、联通 4837 / 9929 与移动 CMI 线路详解</h1>
+              <p class="paper-summary">一文理清国内三大运营商常见跨境骨干网代号（163、CN2 GIA、4837、9929、CMI）的路由优先级与晚高峰拥塞差异。</p>
+              <div class="paper-meta"><span>发布：2026-12-11</span><span>分类：三网路由</span><span>阅读：5 分钟</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/knowledge-kb-007-isp-routing-ct-cu-cm.svg" alt="电信 163 / CN2 GIA、联通 4837 / 9929 与移动 CMI 线路详解 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <h2 id="sec-1">一、中国电信：163 骨干网 vs CN2 GIA</h2>
+              <p>163 骨干网用户基数最大，晚高峰国际出口拥塞严重；CN2 GIA（AS4809）属于精品双向优先通道，成本高昂但晚高峰丢包极低。</p>
+              <h2 id="sec-2">二、中国联通：AS4837 与 AS9929</h2>
+              <p>联通 4837 属于普通民用骨干但负载相对电信 163 较轻；9929（CUII）对标电信 CN2 GIA，为联通高端政企精品网。</p>
+              <h2 id="sec-3">三、中国移动：CMI 与专线入口协同</h2>
+              <p>移动跨境主要经香港 CMI 出口，在亚太方向表现较好。对于采用国内多线 BGP 入口 + IEPL/IPLC 专线的机场，三网均可就近接入并绕开公网拥塞。</p>
+              <h2 id="sec-4">四、延伸阅读与选型对照</h2>
+              <p>掌握上述基础原理后，可前往 <a href="../recommendations.html">2027机场推荐（15家汇总）</a> 或 <a href="../rankings.html">机场排行评分榜</a> 结合自身宽带环境对比方案，并参考 <a href="../tutorials/clash-mihomo-routing-dns-guide.html">客户端配置教程</a> 完成部署。</p>
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>机场节点知识库编辑整理（最近核验：2026-12-11）。
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="kb-006-single-thread-vs-multi-thread.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>单线程测速与多线程测速的区别：为什么跑满千兆依然卡顿？</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回知识库</a>
+              <a href="kb-008-udp-qos-and-quic.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>运营商 UDP QoS 限速是什么？对 Hysteria2 与 HTTP/3 的影响</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc">
+              <h2>本文目录</h2>
+              <ul class="side-list">
+                <li><a href="#sec-1">一、中国电信：163 骨干网 vs CN2 GIA</a></li>
+                <li><a href="#sec-2">二、中国联通：AS4837 与 AS9929</a></li>
+                <li><a href="#sec-3">三、中国移动：CMI 与专线入口协同</a></li>
+                <li><a href="#sec-4">四、延伸阅读与选型对照</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回知识库</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

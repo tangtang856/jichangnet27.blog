@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GeoSite 与 GeoIP 分流规则数据库原理解析与更新策略 | 知识库 - 机场节点知识库</title>
+    <meta name="description" content="详解客户端中 GeoSite 域名库与 GeoIP 地址库的分流匹配顺序，避免国内网站绕路或海外站点直连打不开。" />
+    <meta name="keywords" content="GeoSite,GeoIP,规则分流,Rule模式,国内直连" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/knowledge/kb-010-geosite-geoip-rules.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "GeoSite 与 GeoIP 分流规则数据库原理解析与更新策略",
+        "description": "详解客户端中 GeoSite 域名库与 GeoIP 地址库的分流匹配顺序，避免国内网站绕路或海外站点直连打不开。",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": { "@type": "Organization", "name": "机场节点知识库" }
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="index.html" aria-current="page">知识库</a>
+          <a href="../recommendations.html">机场推荐</a>
+          <a href="../rankings.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../tutorials/index.html">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">知识库</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li><li><a href="../search.html">站内搜索</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">知识库</a> / <strong>GeoSite 与 GeoIP 分流规则数据库原理解析与更新策略</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">知识库 · 分流规则</span>
+              <h1>GeoSite 与 GeoIP 分流规则数据库原理解析与更新策略</h1>
+              <p class="paper-summary">详解客户端中 GeoSite 域名库与 GeoIP 地址库的分流匹配顺序，避免国内网站绕路或海外站点直连打不开。</p>
+              <div class="paper-meta"><span>发布：2026-12-11</span><span>分类：分流规则</span><span>阅读：5 分钟</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/knowledge-kb-010-geosite-geoip-rules.svg" alt="GeoSite 与 GeoIP 分流规则数据库原理解析与更新策略 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <h2 id="sec-1">一、GeoSite 与 GeoIP 的分工</h2>
+              <p>GeoSite 按域名清单匹配（如 cn、netflix、openai），可在发起 DNS 解析前直接分流；GeoIP 按目标 IP 归属地匹配，适合兜底处理未收录域名的直连需求。</p>
+              <h2 id="sec-2">二、规则匹配优先级要点</h2>
+              <p>常规规则顺序为：局域网直连 → 广告/隐私拦截 → 专属 AI/流媒体策略组 → 国内域名（GEOSITE,cn）直连 → 国内 IP（GEOIP,CN）直连 → 兜底 MATCH 走代理。</p>
+              <h2 id="sec-3">三、定期更新规则库</h2>
+              <p>由于云服务商 IP 段与流媒体域名持续变动，建议在客户端开启每周自动更新 GeoData / Rule-Set 数据库。</p>
+              <h2 id="sec-4">四、延伸阅读与选型对照</h2>
+              <p>掌握上述基础原理后，可前往 <a href="../recommendations.html">2027机场推荐（15家汇总）</a> 或 <a href="../rankings.html">机场排行评分榜</a> 结合自身宽带环境对比方案，并参考 <a href="../tutorials/clash-mihomo-routing-dns-guide.html">客户端配置教程</a> 完成部署。</p>
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>机场节点知识库编辑整理（最近核验：2026-12-11）。
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="kb-009-tls-fingerprint-and-reality.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>TLS 指纹识别（JA3/JA4）与 XTLS-Reality 抗探测原理解析</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回知识库</a>
+              <a href="kb-011-ai-tools-node-requirements.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>稳定使用 ChatGPT、Claude 与 Gemini 对节点有哪些要求？</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc">
+              <h2>本文目录</h2>
+              <ul class="side-list">
+                <li><a href="#sec-1">一、GeoSite 与 GeoIP 的分工</a></li>
+                <li><a href="#sec-2">二、规则匹配优先级要点</a></li>
+                <li><a href="#sec-3">三、定期更新规则库</a></li>
+                <li><a href="#sec-4">四、延伸阅读与选型对照</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回知识库</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ICMP Ping、TCPing 与 URL-Test 延迟测速有什么区别？ | 知识库 - 机场节点知识库</title>
+    <meta name="description" content="解释为什么不能只看客户端的 Ping 数值判断节点快慢，深入对比三种延迟测试方式的技术含义与参考价值。" />
+    <meta name="keywords" content="URL-Test,TCPing,ICMP Ping,延迟测速,节点抖动" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/knowledge/kb-005-tcping-vs-icmp-ping-urltest.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "ICMP Ping、TCPing 与 URL-Test 延迟测速有什么区别？",
+        "description": "解释为什么不能只看客户端的 Ping 数值判断节点快慢，深入对比三种延迟测试方式的技术含义与参考价值。",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": { "@type": "Organization", "name": "机场节点知识库" }
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="index.html" aria-current="page">知识库</a>
+          <a href="../recommendations.html">机场推荐</a>
+          <a href="../rankings.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../tutorials/index.html">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">知识库</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li><li><a href="../search.html">站内搜索</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">知识库</a> / <strong>ICMP Ping、TCPing 与 URL-Test 延迟测速有什么区别？</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">知识库 · 测速与指标</span>
+              <h1>ICMP Ping、TCPing 与 URL-Test 延迟测速有什么区别？</h1>
+              <p class="paper-summary">解释为什么不能只看客户端的 Ping 数值判断节点快慢，深入对比三种延迟测试方式的技术含义与参考价值。</p>
+              <div class="paper-meta"><span>发布：2026-12-11</span><span>分类：测速与指标</span><span>阅读：5 分钟</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/knowledge-kb-005-tcping-vs-icmp-ping-urltest.svg" alt="ICMP Ping、TCPing 与 URL-Test 延迟测速有什么区别？ 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <h2 id="sec-1">一、为什么 ICMP Ping 容易失真</h2>
+              <p>许多中转机房或防火墙会限制 ICMP 报文，且 ICMP 仅测量到本地入口的往返时间，无法反映跨境专线与海外落地节点的真实响应。</p>
+              <h2 id="sec-2">二、TCPing 与 URL-Test 的优势</h2>
+              <p>TCPing 测量 TCP 三次握手耗时；URL-Test 则通过代理节点完整发起一次 HTTPS 请求（如访问 generate_204），包含加密握手与跨境全链路耗时，最接近真实网页打开体验。</p>
+              <h2 id="sec-3">三、结合抖动与单线程速率综合判断</h2>
+              <p>除单次延迟外，更应关注连续 20 次采样的延迟抖动（Jitter）与晚高峰单线程下载速率。</p>
+              <h2 id="sec-4">四、延伸阅读与选型对照</h2>
+              <p>掌握上述基础原理后，可前往 <a href="../recommendations.html">2027机场推荐（15家汇总）</a> 或 <a href="../rankings.html">机场排行评分榜</a> 结合自身宽带环境对比方案，并参考 <a href="../tutorials/clash-mihomo-routing-dns-guide.html">客户端配置教程</a> 完成部署。</p>
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>机场节点知识库编辑整理（最近核验：2026-12-11）。
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="kb-004-tun-mode-vs-system-proxy.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>TUN 虚拟网卡模式与系统代理有什么区别？何时必须开启 TUN</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回知识库</a>
+              <a href="kb-006-single-thread-vs-multi-thread.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>单线程测速与多线程测速的区别：为什么跑满千兆依然卡顿？</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc">
+              <h2>本文目录</h2>
+              <ul class="side-list">
+                <li><a href="#sec-1">一、为什么 ICMP Ping 容易失真</a></li>
+                <li><a href="#sec-2">二、TCPing 与 URL-Test 的优势</a></li>
+                <li><a href="#sec-3">三、结合抖动与单线程速率综合判断</a></li>
+                <li><a href="#sec-4">四、延伸阅读与选型对照</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回知识库</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2027 节点晚高峰实测方法：延迟抖动、吞吐量与解锁评估标准 | 机场测评 - 机场节点知识库</title>
+    <meta name="description" content="公开机场测评栏目采用的固定测试环境、晚高峰采样窗口（20:00–23:00）、单/多线程吞吐与流媒体解锁核验方法。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/reviews/2027-evening-peak-benchmark-methodology.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航"><a href="../index.html">首页</a><a href="../knowledge/index.html">知识库</a><a href="../recommendations.html">机场推荐</a><a href="../rankings.html">机场排行</a><a href="index.html" aria-current="page">机场测评</a><a href="../tutorials/index.html">使用教程</a><a href="../blog/index.html">博客文章</a></nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">机场测评</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">机场测评</a> / <strong>2027 晚高峰实测方法</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">机场测评 · 测评方法</span>
+              <h1>2027 节点晚高峰实测方法：延迟抖动、吞吐量与解锁评估标准</h1>
+              <p class="paper-summary">公开机场测评栏目采用的固定测试环境、晚高峰采样窗口（20:00–23:00）、单/多线程吞吐与流媒体解锁核验方法。</p>
+              <div class="paper-meta"><span>发布：2026-12-05</span><span>更新：2026-12-11</span><span>环境：华东电信 500M / Mihomo</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/reviews-2027-evening-peak-benchmark-methodology.svg" alt="2027 节点晚高峰实测方法：延迟抖动、吞吐量与解锁评估标准 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <h2 id="sec-1">一、固定测试环境与采样时段</h2>
+              <ul>
+                <li><strong>本地宽带与地区：</strong>明确标注电信/联通/移动及所在地区。</li>
+                <li><strong>采样窗口：</strong>重点覆盖 <strong>20:00–23:00 晚高峰</strong>。</li>
+              </ul>
+              <h2 id="sec-2">二、核心评估指标</h2>
+              <ul>
+                <li><strong>延迟与抖动：</strong>采用 TLS 握手耗时（URL Test）连续 20 次采样 P95 抖动值。</li>
+                <li><strong>单线程与多线程吞吐：</strong>区分网页首屏速度与总带宽冗余。</li>
+              </ul>
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>本站标准化测速基线与多时段采样规范（最近核验：2026-12-11）。
+          
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="tiaotiaoyu.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>跳跳鱼加速器 深度评测</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回机场测评</a>
+              <a href="breezenet.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>微风网络 Breezenet 深度评测：套餐资费、线路架构与晚高峰测速报告</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc"><h2>本文目录</h2><ul class="side-list"><li><a href="#sec-1">一、固定测试环境与采样时段</a></li><li><a href="#sec-2">二、核心评估指标</a></li></ul></section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回测评</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

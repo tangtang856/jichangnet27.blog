@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Hysteria2 弱网加速分析：进阶选型与长期维护清单">
+  <defs>
+    <linearGradient id="g_46d0806d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_46d0806d)"/>
+  
+        <g opacity="0.28">
+          <rect x="520" y="199" width="32" height="141" rx="6" fill="#e879f9"/>
+          <rect x="570" y="176" width="32" height="164" rx="6" fill="#c084fc"/>
+          <rect x="620" y="119" width="32" height="221" rx="6" fill="#e879f9"/>
+          <rect x="670" y="196" width="32" height="144" rx="6" fill="#c084fc"/>
+          <rect x="720" y="126" width="32" height="214" rx="6" fill="#e879f9"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#e879f9" fill-opacity="0.2" stroke="#e879f9" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#e879f9" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#faf5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">Hysteria2 弱网加速分析：进</text>
+  <text x="44" y="214" fill="#faf5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">阶选型与长期维护清单</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#e879f9" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#e9d5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#e9d5ff" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-050-hysteria2-quic-maintenance</text>
+</svg>

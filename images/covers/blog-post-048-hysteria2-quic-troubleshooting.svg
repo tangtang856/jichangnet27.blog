@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Hysteria2 弱网加速分析：稳定性优化与排错思路">
+  <defs>
+    <linearGradient id="g_478facfb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_478facfb)"/>
+  
+        <g opacity="0.28" fill="#60a5fa">
+          <circle cx="546" cy="110" r="6"/><circle cx="596" cy="110" r="4"/><circle cx="646" cy="110" r="8" fill="#34d399"/><circle cx="696" cy="110" r="5"/>
+          <circle cx="546" cy="170" r="4"/><circle cx="596" cy="170" r="9" fill="#34d399"/><circle cx="646" cy="170" r="5"/><circle cx="696" cy="170" r="7"/>
+          <circle cx="546" cy="230" r="7"/><circle cx="596" cy="230" r="5"/><circle cx="646" cy="230" r="6"/><circle cx="696" cy="230" r="9" fill="#34d399"/>
+          <circle cx="546" cy="290" r="5"/><circle cx="596" cy="290" r="7"/><circle cx="646" cy="290" r="4"/><circle cx="696" cy="290" r="6"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#60a5fa" fill-opacity="0.2" stroke="#60a5fa" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#60a5fa" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#f9fafb" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">Hysteria2 弱网加速分析：稳</text>
+  <text x="44" y="214" fill="#f9fafb" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">定性优化与排错思路</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#d1d5db" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#d1d5db" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-048-hysteria2-quic-troubleshooting</text>
+</svg>

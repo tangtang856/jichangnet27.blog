@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="飞猫云 深度评测：套餐资费、线路架构与晚高峰测速报告">
+  <defs>
+    <linearGradient id="g_82f3e626" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_82f3e626)"/>
+  
+        <g opacity="0.28" fill="#a78bfa">
+          <circle cx="507" cy="110" r="6"/><circle cx="557" cy="110" r="4"/><circle cx="607" cy="110" r="8" fill="#f472b6"/><circle cx="657" cy="110" r="5"/>
+          <circle cx="507" cy="170" r="4"/><circle cx="557" cy="170" r="9" fill="#f472b6"/><circle cx="607" cy="170" r="5"/><circle cx="657" cy="170" r="7"/>
+          <circle cx="507" cy="230" r="7"/><circle cx="557" cy="230" r="5"/><circle cx="607" cy="230" r="6"/><circle cx="657" cy="230" r="9" fill="#f472b6"/>
+          <circle cx="507" cy="290" r="5"/><circle cx="557" cy="290" r="7"/><circle cx="607" cy="290" r="4"/><circle cx="657" cy="290" r="6"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#a78bfa" fill-opacity="0.2" stroke="#a78bfa" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#a78bfa" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">机场测评</text>
+  <text x="44" y="168" fill="#f5f3ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">飞猫云 深度评测：套餐资费、线路架构</text>
+  <text x="44" y="214" fill="#f5f3ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">与晚高峰测速报告</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#ddd6fe" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#ddd6fe" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">reviews-feimaoyun</text>
+</svg>

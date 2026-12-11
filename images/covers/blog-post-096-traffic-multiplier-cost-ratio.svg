@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="节点倍率与单 GB 成本折算：性价比与流量配额评估">
+  <defs>
+    <linearGradient id="g_528da3c0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#451a03"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_528da3c0)"/>
+  
+        <g opacity="0.22">
+          <rect x="551" y="60" width="24" height="320" rx="12" transform="rotate(24 620 220)" fill="#fbbf24"/>
+          <rect x="606" y="40" width="16" height="340" rx="8" transform="rotate(24 620 220)" fill="#f97316"/>
+          <rect x="651" y="70" width="32" height="300" rx="16" transform="rotate(24 620 220)" fill="#fbbf24"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#fbbf24" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#fffbeb" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">节点倍率与单 GB 成本折算：性价比</text>
+  <text x="44" y="214" fill="#fffbeb" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">与流量配额评估</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#fde68a" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#fde68a" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-096-traffic-multiplier-cost-ratio</text>
+</svg>

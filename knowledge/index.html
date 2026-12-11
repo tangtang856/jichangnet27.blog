@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>知识库（共 22 篇）— 机场节点基础概念、协议原理与线路百科 | 机场节点知识库</title>
+    <meta name="description" content="系统整理 22 篇传输协议、IEPL/IPLC/BGP 线路区别、DNS 防泄露、流媒体解锁与选型避坑基础条目。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/knowledge/" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航"><a href="../index.html">首页</a><a href="index.html" aria-current="page">知识库</a><a href="../recommendations.html">机场推荐</a><a href="../rankings.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="../tutorials/index.html">使用教程</a><a href="../blog/index.html">博客文章</a></nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">知识库</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <strong>知识库</strong></div>
+        <header class="banner-head">
+          <span class="pill">基础概念 · 共 22 篇</span>
+          <h1>知识库：协议原理、线路类型与术语百科</h1>
+          <p>汇集 22 篇系统化基础条目，覆盖线路架构、现代传输协议、三网路由、DNS 防泄露、流媒体与 AI 解锁及安全排错。</p>
+        </header>
+
+        <div id="filter-bar" class="filter-bar" role="group" aria-label="知识库分类筛选">
+          <button type="button" class="filter-btn is-active" data-filter="all">全部条目 (22)</button>
+          <button type="button" class="filter-btn" data-filter="线路">线路与路由</button>
+          <button type="button" class="filter-btn" data-filter="协议">传输协议</button>
+          <button type="button" class="filter-btn" data-filter="测速">测速与指标</button>
+          <button type="button" class="filter-btn" data-filter="DNS">DNS与安全</button>
+          <button type="button" class="filter-btn" data-filter="解">解锁与AI</button>
+          <button type="button" class="filter-btn" data-filter="选型">选型与容灾</button>
+        </div>
+
+        <div class="portal-grid-3" id="filter-grid">
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">线路架构</span><span>#01</span></div>
+            <h3><a href="line-types-iepl-iplc-bgp.html">IEPL、IPLC、BGP 中转与直连线路有什么区别？</a></h3>
+            <p>系统解析节点服务中常见的 IEPL、IPLC 专线与 BGP 中转、普通直连线路的技术差异、成本结构与晚高峰稳定性表现。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="line-types-iepl-iplc-bgp.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">传输协议</span><span>#02</span></div>
+            <h3><a href="proxy-protocols-comparison-2027.html">2027 主流传输协议对比：VLESS Reality、Trojan 与 Hysteria2</a></h3>
+            <p>对比 VLESS Reality、Trojan、Hysteria2 与 Shadowsocks-2022 的传输特性、抗干扰能力与客户端兼容性。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="proxy-protocols-comparison-2027.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">资费与倍率</span><span>#03</span></div>
+            <h3><a href="kb-001-node-multiplier-explained.html">节点倍率（0.5x / 1x / 2x / 5x）是什么意思？如何避免流量翻倍消耗</a></h3>
+            <p>深入解析机场节点名称中的倍率计费机制，说明专线高倍率节点与低倍率下载节点的区分方法与省流策略。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-001-node-multiplier-explained.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">IP 与解锁</span><span>#04</span></div>
+            <h3><a href="kb-002-native-ip-vs-broadcast-ip.html">原生 IP、广播 IP 与双 ISP 住宅 IP 有什么区别？</a></h3>
+            <p>解析节点落地端常见的原生 IP、广播 IP 与双 ISP 住宅 IP 的归属判定机制，以及对 Netflix、ChatGPT 与跨境业务的影响。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-002-native-ip-vs-broadcast-ip.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">DNS 与隐私</span><span>#05</span></div>
+            <h3><a href="kb-003-dns-leak-and-fake-ip.html">什么是 DNS 泄露？Fake-IP 与 Redir-Host 两种模式对比</a></h3>
+            <p>系统讲解代理环境下的 DNS 泄露成因，对比 Mihomo/Clash 中 Fake-IP 与 Redir-Host 的解析原理、延迟差异与配置建议。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-003-dns-leak-and-fake-ip.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">客户端原理</span><span>#06</span></div>
+            <h3><a href="kb-004-tun-mode-vs-system-proxy.html">TUN 虚拟网卡模式与系统代理有什么区别？何时必须开启 TUN</a></h3>
+            <p>对比系统代理（HTTP/SOCKS5）与 TUN 虚拟网卡在网络栈层级的差异，说明命令行、游戏与桌面应用无法走代理的解决方法。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-004-tun-mode-vs-system-proxy.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">测速与指标</span><span>#07</span></div>
+            <h3><a href="kb-005-tcping-vs-icmp-ping-urltest.html">ICMP Ping、TCPing 与 URL-Test 延迟测速有什么区别？</a></h3>
+            <p>解释为什么不能只看客户端的 Ping 数值判断节点快慢，深入对比三种延迟测试方式的技术含义与参考价值。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-005-tcping-vs-icmp-ping-urltest.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">测速与指标</span><span>#08</span></div>
+            <h3><a href="kb-006-single-thread-vs-multi-thread.html">单线程测速与多线程测速的区别：为什么跑满千兆依然卡顿？</a></h3>
+            <p>拆解测速工具中单线程与多线程吞吐量的本质差异，说明网页首屏加载、视频起播与大文件下载各自依赖的带宽指标。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-006-single-thread-vs-multi-thread.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">三网路由</span><span>#09</span></div>
+            <h3><a href="kb-007-isp-routing-ct-cu-cm.html">电信 163 / CN2 GIA、联通 4837 / 9929 与移动 CMI 线路详解</a></h3>
+            <p>一文理清国内三大运营商常见跨境骨干网代号（163、CN2 GIA、4837、9929、CMI）的路由优先级与晚高峰拥塞差异。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-007-isp-routing-ct-cu-cm.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">协议与传输</span><span>#10</span></div>
+            <h3><a href="kb-008-udp-qos-and-quic.html">运营商 UDP QoS 限速是什么？对 Hysteria2 与 HTTP/3 的影响</a></h3>
+            <p>分析国内部分宽带运营商对大流量 UDP 连接实施 QoS 限速或丢包的现象，以及使用 Hysteria2/TUIC 时的应对方案。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-008-udp-qos-and-quic.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">协议与安全</span><span>#11</span></div>
+            <h3><a href="kb-009-tls-fingerprint-and-reality.html">TLS 指纹识别（JA3/JA4）与 XTLS-Reality 抗探测原理解析</a></h3>
+            <p>通俗介绍防火墙如何通过 TLS 握手指纹识别异常代理流量，以及 Reality 协议如何消除固定证书特征。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-009-tls-fingerprint-and-reality.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">分流规则</span><span>#12</span></div>
+            <h3><a href="kb-010-geosite-geoip-rules.html">GeoSite 与 GeoIP 分流规则数据库原理解析与更新策略</a></h3>
+            <p>详解客户端中 GeoSite 域名库与 GeoIP 地址库的分流匹配顺序，避免国内网站绕路或海外站点直连打不开。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-010-geosite-geoip-rules.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">AI 与办公</span><span>#13</span></div>
+            <h3><a href="kb-011-ai-tools-node-requirements.html">稳定使用 ChatGPT、Claude 与 Gemini 对节点有哪些要求？</a></h3>
+            <p>总结 2027 年高频使用海外 AI 大模型与 API 接口时的地区限制、IP 纯净度与长连接稳定性要求。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-011-ai-tools-node-requirements.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">流媒体</span><span>#14</span></div>
+            <h3><a href="kb-012-streaming-4k-unlock-guide.html">Netflix、Disney+ 与 YouTube 4K 流媒体解锁机制与带宽需求</a></h3>
+            <p>讲解流媒体平台区分“自制剧”与“非自制剧”的解锁机制、DNS 解锁原理以及流畅播放 4K HDR 所需的单线程速率。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-012-streaming-4k-unlock-guide.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">订阅管理</span><span>#15</span></div>
+            <h3><a href="kb-013-subscription-format-conversion.html">Clash、sing-box 与通用 Base64 订阅格式的区别与安全转换</a></h3>
+            <p>解释不同客户端订阅格式的技术差异，说明为何不建议使用来路不明的在线订阅转换网站以及本地转换方案。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-013-subscription-format-conversion.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">策略组进阶</span><span>#16</span></div>
+            <h3><a href="kb-014-url-test-fallback-loadbalance.html">策略组模式详解：Select、URL-Test、Fallback 与 Load-Balance</a></h3>
+            <p>对比 Clash/Mihomo 四种核心代理组模式的工作机制，指导在不同业务场景下选择最合适的自动调度策略。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-014-url-test-fallback-loadbalance.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">软路由与家庭网络</span><span>#17</span></div>
+            <h3><a href="kb-015-soft-router-openwrt-proxy.html">家庭全屋代理方案：OpenWrt 软路由与旁路由部署基础认知</a></h3>
+            <p>介绍家庭多设备环境下的主路由、旁路由透明代理架构优缺点，以及硬件性能（CPU AES 加速）选型建议。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-015-soft-router-openwrt-proxy.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">网络兼容</span><span>#18</span></div>
+            <h3><a href="kb-016-campus-and-enterprise-network.html">校园网与企业内网环境下节点连接失败的常见原因与对策</a></h3>
+            <p>剖析校园网与公司防火墙对非常用端口、UDP 协议及特征流量的限制机制，提供合规排错与协议选择建议。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-016-campus-and-enterprise-network.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">选型策略</span><span>#19</span></div>
+            <h3><a href="kb-017-monthly-vs-annual-plan-risk.html">月付、季付还是年付？节点服务订阅周期与风险控制指南</a></h3>
+            <p>结合 2027机场推荐 选型经验，分析不同付费周期的折扣与潜在风险，给出新手到资深用户的理性订阅组合策略。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-017-monthly-vs-annual-plan-risk.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">故障排查</span><span>#20</span></div>
+            <h3><a href="kb-018-system-time-and-tls-handshake.html">系统时间误差导致全部节点超时？TLS 证书校验与 NTP 同步说明</a></h3>
+            <p>解释为何电脑或手机本地时间偏差超过 60–90 秒会导致 V2Ray/Trojan/Reality 全部连接失败，以及各系统一键校准方法。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-018-system-time-and-tls-handshake.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">容灾实践</span><span>#21</span></div>
+            <h3><a href="kb-019-dual-subscription-failover.html">如何在客户端配置双机场容灾备份？主备无缝切换实战思路</a></h3>
+            <p>介绍如何通过 Proxy-Providers 合并两家不同上游架构的机场订阅，实现主力线路维护时自动无缝切换至备用节点。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-019-dual-subscription-failover.html">阅读 →</a></div>
+          </article>
+          <article class="p-card">
+            <div class="p-card-meta"><span class="pill">安全与合规</span><span>#22</span></div>
+            <h3><a href="kb-020-2027-node-security-checklist.html">2027 节点使用安全自检清单：从客户端下载到日常隐私防护</a></h3>
+            <p>梳理开源客户端下载核验、订阅链接脱敏、WebRTC 防泄露与合规使用等 6 项核心安全自检要点。</p>
+            <div class="p-card-foot"><time datetime="2026-12-11">2026-12-11</time><a href="kb-020-2027-node-security-checklist.html">阅读 →</a></div>
+          </article>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="../index.html" style="color:#cbd5e1;">返回首页</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+    <script>
+      (function () {
+        var bar = document.getElementById('filter-bar');
+        var grid = document.getElementById('filter-grid');
+        if (!bar || !grid) return;
+        var cards = grid.querySelectorAll('.p-card');
+        bar.addEventListener('click', function (e) {
+          var btn = e.target.closest('.filter-btn');
+          if (!btn) return;
+          bar.querySelectorAll('.filter-btn').forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          var key = btn.getAttribute('data-filter');
+          cards.forEach(function (card) {
+            if (key === 'all') { card.style.display = ''; return; }
+            var text = card.textContent || '';
+            card.style.display = text.indexOf(key) !== -1 ? '' : 'none';
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="暮光网络 深度评测：套餐资费、线路架构与晚高峰测速报告">
+  <defs>
+    <linearGradient id="g_5c5f4c05" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_5c5f4c05)"/>
+  
+        <g opacity="0.28" stroke="#34d399" stroke-width="2" fill="none">
+          <line x1="560" y1="116" x2="670" y2="186" />
+          <line x1="670" y1="186" x2="730" y2="111" />
+          <line x1="670" y1="186" x2="610" y2="296" />
+          <line x1="610" y1="296" x2="735" y2="314" />
+          <circle cx="560" cy="116" r="10" fill="#34d399" />
+          <circle cx="670" cy="186" r="14" fill="#2dd4bf" />
+          <circle cx="730" cy="111" r="8" fill="#34d399" />
+          <circle cx="610" cy="296" r="11" fill="#34d399" />
+          <circle cx="735" cy="314" r="9" fill="#2dd4bf" />
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#34d399" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">机场测评</text>
+  <text x="44" y="168" fill="#f0fdf4" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">暮光网络 深度评测：套餐资费、线路架</text>
+  <text x="44" y="214" fill="#f0fdf4" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">构与晚高峰测速报告</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#a7f3d0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#a7f3d0" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">reviews-muguang</text>
+</svg>

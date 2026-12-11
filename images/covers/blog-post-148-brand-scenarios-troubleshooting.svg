@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="主流节点品牌场景适配对比：稳定性优化与排错思路">
+  <defs>
+    <linearGradient id="g_5c0a654d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_5c0a654d)"/>
+  
+        <g opacity="0.32" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="490,297 540,263 590,262 645,183 700,197 755,148" stroke="#34d399" stroke-width="4"/>
+          <polyline points="490,332 550,313 610,302 665,248 720,247 755,208" stroke="#2dd4bf" stroke-width="2.5" stroke-dasharray="5 5"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#34d399" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#f0fdf4" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">主流节点品牌场景适配对比：稳定性优化</text>
+  <text x="44" y="214" fill="#f0fdf4" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">与排错思路</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#a7f3d0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#a7f3d0" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-148-brand-scenarios-troubleshooting</text>
+</svg>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>路由器固件 (PassWall / Merlin)：局域网共享代理与多设备协同 | 使用教程 - 机场节点知识库</title>
+    <meta name="description" content="面向 Router 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/tutorials/tut-069-router-passwall-lan-sharing.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="../knowledge/index.html">知识库</a>
+          <a href="../recommendations.html">机场推荐</a>
+          <a href="../rankings.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../tutorials/index.html" aria-current="page">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html">使用教程</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li><li><a href="../search.html">站内搜索</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">使用教程</a> / <strong>路由器固件 (PassWall / Merlin)：局域网共享代理与多设备协同</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">使用教程 · 进阶 · Router</span>
+              <h1>路由器固件 (PassWall / Merlin)：局域网共享代理与多设备协同</h1>
+              <p class="paper-summary">面向 Router 用户的 局域网共享代理与多设备协同 实操教程，包含配置检查要点、YAML/参数示例与常见问题排查步骤。</p>
+              <div class="paper-meta"><span>教程：#069</span><span>更新：2026-12-11</span><span>平台：Router</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/tutorials-tut-069-router-passwall-lan-sharing.svg" alt="路由器固件 (PassWall / Merlin)：局域网共享代理与多设备协同 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              
+      <h2 id="sec-1">一、适用环境与前置准备</h2>
+      <p>本教程适用于 <strong>路由器固件 (PassWall / Merlin)</strong> 环境，难度等级：<strong>进阶</strong>。开始配置前，请确认已从 <a href="../recommendations.html">2027机场推荐</a> 或服务商面板获取有效订阅链接，并核对系统时间准确。</p>
+      <h2 id="sec-2">二、关键配置步骤与示例</h2>
+      <p>按以下参考片段检查客户端核心配置（实际字段名称请以对应客户端版本为准）：</p>
+      <pre><code>allow-lan: true
+bind-address: &quot;*&quot;
+mixed-port: 7890</code></pre>
+      <ul>
+        <li>确认代理模式处于规则分流（Rule），避免国内直连流量误走海外节点。</li>
+        <li>若使用专线节点，请留意节点名称中的倍率标识，大流量下载建议切换至 1x 常规节点。</li>
+      </ul>
+      <h2 id="sec-3">三、验证与排错建议</h2>
+      <p>完成设置后，可先测试常规网页与延迟响应；若出现节点全部超时，请参考 <a href="../knowledge/proxy-protocols-comparison-2027.html">主流传输协议对比</a> 切换备用协议或刷新订阅。</p>
+    
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>机场节点知识库编辑整理（最近核验：2026-12-11）。选型对比请结合 <a href="../recommendations.html">2027机场推荐</a> 与 <a href="../rankings.html">机场排行</a>。
+          
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="tut-068-router-passwall-timeout-tls-fix.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>路由器固件 (PassWall / Merlin)：常见连接超时与 TLS 握手失败排查</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回使用教程</a>
+              <a href="tut-070-router-passwall-backup-restore.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>路由器固件 (PassWall / Merlin)：配置文件本地备份与规则迁移恢复</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc">
+              <h2>本文目录</h2>
+              <ul class="side-list">
+                <li><a href="#sec-1">一、适用环境与前置准备</a></li><li><a href="#sec-2">二、关键配置步骤与示例</a></li><li><a href="#sec-3">三、验证与排错建议</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回使用教程</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

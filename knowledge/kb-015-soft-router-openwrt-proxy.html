@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>家庭全屋代理方案：OpenWrt 软路由与旁路由部署基础认知 | 知识库 - 机场节点知识库</title>
+    <meta name="description" content="介绍家庭多设备环境下的主路由、旁路由透明代理架构优缺点，以及硬件性能（CPU AES 加速）选型建议。" />
+    <meta name="keywords" content="OpenWrt,软路由,旁路由,透明代理,OpenClash" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/knowledge/kb-015-soft-router-openwrt-proxy.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "家庭全屋代理方案：OpenWrt 软路由与旁路由部署基础认知",
+        "description": "介绍家庭多设备环境下的主路由、旁路由透明代理架构优缺点，以及硬件性能（CPU AES 加速）选型建议。",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": { "@type": "Organization", "name": "机场节点知识库" }
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="index.html" aria-current="page">知识库</a>
+          <a href="../recommendations.html">机场推荐</a>
+          <a href="../rankings.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../tutorials/index.html">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">知识库</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li><li><a href="../search.html">站内搜索</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">知识库</a> / <strong>家庭全屋代理方案：OpenWrt 软路由与旁路由部署基础认知</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">知识库 · 软路由与家庭网络</span>
+              <h1>家庭全屋代理方案：OpenWrt 软路由与旁路由部署基础认知</h1>
+              <p class="paper-summary">介绍家庭多设备环境下的主路由、旁路由透明代理架构优缺点，以及硬件性能（CPU AES 加速）选型建议。</p>
+              <div class="paper-meta"><span>发布：2026-12-11</span><span>分类：软路由与家庭网络</span><span>阅读：5 分钟</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/knowledge-kb-015-soft-router-openwrt-proxy.svg" alt="家庭全屋代理方案：OpenWrt 软路由与旁路由部署基础认知 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <h2 id="sec-1">一、为什么需要路由器级代理</h2>
+              <p>智能电视（Apple TV / Android TV）、游戏主机（PS5 / Switch）与 IoT 设备往往不便安装客户端，通过 OpenWrt 软路由可实现局域网内全设备无感分流。</p>
+              <h2 id="sec-2">二、主路由 vs 旁路由架构对比</h2>
+              <p>主路由一体化架构简洁但故障会影响全屋断网；旁路由仅将需要代理的设备网关指向旁路由，故障时切回主路由即可恢复，容错率更高。</p>
+              <h2 id="sec-3">三、硬件选型关注点</h2>
+              <p>运行 VLESS Reality 或 Trojan 加密对 CPU 有一定要求，千兆宽带环境建议选择支持 AES-NI 指令集的 x86 软路由或高性能 ARM 处理器。</p>
+              <h2 id="sec-4">四、延伸阅读与选型对照</h2>
+              <p>掌握上述基础原理后，可前往 <a href="../recommendations.html">2027机场推荐（15家汇总）</a> 或 <a href="../rankings.html">机场排行评分榜</a> 结合自身宽带环境对比方案，并参考 <a href="../tutorials/clash-mihomo-routing-dns-guide.html">客户端配置教程</a> 完成部署。</p>
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>机场节点知识库编辑整理（最近核验：2026-12-11）。
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="kb-014-url-test-fallback-loadbalance.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>策略组模式详解：Select、URL-Test、Fallback 与 Load-Balance</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回知识库</a>
+              <a href="kb-016-campus-and-enterprise-network.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>校园网与企业内网环境下节点连接失败的常见原因与对策</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc">
+              <h2>本文目录</h2>
+              <ul class="side-list">
+                <li><a href="#sec-1">一、为什么需要路由器级代理</a></li>
+                <li><a href="#sec-2">二、主路由 vs 旁路由架构对比</a></li>
+                <li><a href="#sec-3">三、硬件选型关注点</a></li>
+                <li><a href="#sec-4">四、延伸阅读与选型对照</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回知识库</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

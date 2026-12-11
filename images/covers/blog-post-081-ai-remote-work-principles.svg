@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="AI 工具与海外办公稳定性：核心原理与底层机制">
+  <defs>
+    <linearGradient id="g_29a21a1e" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#31102f"/>
+      <stop offset="100%" stop-color="#701a75"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_29a21a1e)"/>
+  
+        <g opacity="0.28" stroke="#f472b6" stroke-width="2" fill="none">
+          <line x1="560" y1="119" x2="670" y2="189" />
+          <line x1="670" y1="189" x2="730" y2="114" />
+          <line x1="670" y1="189" x2="610" y2="299" />
+          <line x1="610" y1="299" x2="735" y2="311" />
+          <circle cx="560" cy="119" r="10" fill="#f472b6" />
+          <circle cx="670" cy="189" r="14" fill="#fb7185" />
+          <circle cx="730" cy="114" r="8" fill="#f472b6" />
+          <circle cx="610" cy="299" r="11" fill="#f472b6" />
+          <circle cx="735" cy="311" r="9" fill="#fb7185" />
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#f472b6" fill-opacity="0.2" stroke="#f472b6" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#f472b6" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#fdf2f8" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">AI 工具与海外办公稳定性：核心原理</text>
+  <text x="44" y="214" fill="#fdf2f8" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">与底层机制</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#f472b6" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#fbcfe8" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#fbcfe8" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-081-ai-remote-work-principles</text>
+</svg>

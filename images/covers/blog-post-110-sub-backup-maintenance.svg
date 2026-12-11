@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="订阅安全与双线容灾备份：进阶选型与长期维护清单">
+  <defs>
+    <linearGradient id="g_986154d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_986154d)"/>
+  
+        <g opacity="0.32" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="490,291 540,269 590,256 645,189 700,191 755,154" stroke="#34d399" stroke-width="4"/>
+          <polyline points="490,326 550,319 610,296 665,254 720,241 755,214" stroke="#2dd4bf" stroke-width="2.5" stroke-dasharray="5 5"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#34d399" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#f0fdf4" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">订阅安全与双线容灾备份：进阶选型与长</text>
+  <text x="44" y="214" fill="#f0fdf4" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">期维护清单</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#a7f3d0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#a7f3d0" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-110-sub-backup-maintenance</text>
+</svg>

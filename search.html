@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>站内搜索 — 检索知识库、推荐与教程 | 机场节点知识库</title>
+    <meta name="description" content="通过站内关键词快速检索机场节点知识库中的协议说明、2027机场推荐指南、测评档案与客户端教程。" />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="https://jichangce27.blog/search.html" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="knowledge/index.html">知识库</a>
+          <a href="recommendations.html">机场推荐</a>
+          <a href="rankings.html">机场排行</a>
+          <a href="reviews/index.html">机场测评</a>
+          <a href="tutorials/index.html">使用教程</a>
+          <a href="blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航">
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="knowledge/index.html">知识库</a></li>
+          <li><a href="recommendations.html">机场推荐</a></li>
+          <li><a href="rankings.html">机场排行</a></li>
+          <li><a href="reviews/index.html">机场测评</a></li>
+          <li><a href="tutorials/index.html">使用教程</a></li>
+          <li><a href="blog/index.html">博客文章</a></li>
+          <li><a href="search.html" aria-current="page">站内搜索</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="index.html">首页</a> / <strong>站内搜索</strong></div>
+        <header class="banner-head">
+          <span class="pill">站内检索</span>
+          <h1>站内搜索</h1>
+          <p>输入关键词（如：2027机场推荐、Reality、IEPL、DNS、测速），即时匹配全站栏目与文章。</p>
+        </header>
+        <div class="paper">
+          <form id="site-search-form" class="search-bar" role="search" action="search.html" method="get">
+            <label for="search-query" class="skip-link">搜索关键词</label>
+            <input id="search-query" name="q" type="search" class="search-input" placeholder="输入关键词，例如：Reality、2027机场推荐、DNS..." autocomplete="off" />
+            <button type="submit" class="btn btn-cobalt">搜索</button>
+          </form>
+          <p id="search-status" class="search-status">正在加载检索索引...</p>
+          <div id="search-results" class="search-results"></div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回首页</a></span></div></div></footer>
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+  </body>
+</html>

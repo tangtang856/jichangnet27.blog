@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>原生 IP、广播 IP 与双 ISP 住宅 IP 有什么区别？ | 知识库 - 机场节点知识库</title>
+    <meta name="description" content="解析节点落地端常见的原生 IP、广播 IP 与双 ISP 住宅 IP 的归属判定机制，以及对 Netflix、ChatGPT 与跨境业务的影响。" />
+    <meta name="keywords" content="原生IP,广播IP,双ISP,住宅IP,流媒体解锁,ChatGPT风控" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/knowledge/kb-002-native-ip-vs-broadcast-ip.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "原生 IP、广播 IP 与双 ISP 住宅 IP 有什么区别？",
+        "description": "解析节点落地端常见的原生 IP、广播 IP 与双 ISP 住宅 IP 的归属判定机制，以及对 Netflix、ChatGPT 与跨境业务的影响。",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": { "@type": "Organization", "name": "机场节点知识库" }
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="index.html" aria-current="page">知识库</a>
+          <a href="../recommendations.html">机场推荐</a>
+          <a href="../rankings.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../tutorials/index.html">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">知识库</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li><li><a href="../search.html">站内搜索</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">知识库</a> / <strong>原生 IP、广播 IP 与双 ISP 住宅 IP 有什么区别？</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">知识库 · IP 与解锁</span>
+              <h1>原生 IP、广播 IP 与双 ISP 住宅 IP 有什么区别？</h1>
+              <p class="paper-summary">解析节点落地端常见的原生 IP、广播 IP 与双 ISP 住宅 IP 的归属判定机制，以及对 Netflix、ChatGPT 与跨境业务的影响。</p>
+              <div class="paper-meta"><span>发布：2026-12-11</span><span>分类：IP 与解锁</span><span>阅读：5 分钟</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/knowledge-kb-002-native-ip-vs-broadcast-ip.svg" alt="原生 IP、广播 IP 与双 ISP 住宅 IP 有什么区别？ 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <h2 id="sec-1">一、三类落地 IP 的定义差异</h2>
+              <p>原生 IP 指 IP 注册国家与机房实际所在国家一致；广播 IP 指将他国 IP 段通过 BGP 广播至本地机房，易被识别为跨区；双 ISP 住宅 IP 在 ASN 与 Whois 数据库中均显示为本地宽带运营商属性，风控信任度最高。</p>
+              <h2 id="sec-2">二、对流媒体与 AI 平台的影响</h2>
+              <p>Netflix、Disney+、Hulu 及 OpenAI/Claude 对机房数据中心（Hosting）IP 风控极严。配备原生 IP 或双 ISP 落地的节点能大幅减少验证码弹窗与“服务不可用”拦截。</p>
+              <h2 id="sec-3">三、如何快速自检节点 IP 属性</h2>
+              <p>接入节点后可通过常规 IP 归属检测工具查看 ASN 类型（ISP vs Hosting）与欺诈评分，同时结合机场测评栏目核验实际解锁记录。</p>
+              <h2 id="sec-4">四、延伸阅读与选型对照</h2>
+              <p>掌握上述基础原理后，可前往 <a href="../recommendations.html">2027机场推荐（15家汇总）</a> 或 <a href="../rankings.html">机场排行评分榜</a> 结合自身宽带环境对比方案，并参考 <a href="../tutorials/clash-mihomo-routing-dns-guide.html">客户端配置教程</a> 完成部署。</p>
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>机场节点知识库编辑整理（最近核验：2026-12-11）。
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="kb-001-node-multiplier-explained.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>节点倍率（0.5x / 1x / 2x / 5x）是什么意思？如何避免流量翻倍消耗</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回知识库</a>
+              <a href="kb-003-dns-leak-and-fake-ip.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>什么是 DNS 泄露？Fake-IP 与 Redir-Host 两种模式对比</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc">
+              <h2>本文目录</h2>
+              <ul class="side-list">
+                <li><a href="#sec-1">一、三类落地 IP 的定义差异</a></li>
+                <li><a href="#sec-2">二、对流媒体与 AI 平台的影响</a></li>
+                <li><a href="#sec-3">三、如何快速自检节点 IP 属性</a></li>
+                <li><a href="#sec-4">四、延伸阅读与选型对照</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回知识库</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

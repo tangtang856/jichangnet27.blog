@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IEPL、IPLC、BGP 中转与直连线路有什么区别？ | 知识库 - 机场节点知识库</title>
+    <meta name="description" content="系统解析节点服务中常见的 IEPL、IPLC 专线与 BGP 中转、普通直连线路的技术差异、成本结构与晚高峰稳定性表现。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/knowledge/line-types-iepl-iplc-bgp.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="../index.html">首页</a><a href="index.html" aria-current="page">知识库</a><a href="../recommendations.html">机场推荐</a><a href="../rankings.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="../tutorials/index.html">使用教程</a><a href="../blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">知识库</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li><li><a href="../reviews/index.html">机场测评</a></li><li><a href="../tutorials/index.html">使用教程</a></li><li><a href="../blog/index.html">博客文章</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">知识库</a> / <strong>IEPL、IPLC 与 BGP 中转区别</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">知识库 · 线路架构</span>
+              <h1>IEPL、IPLC、BGP 中转与直连线路有什么区别？</h1>
+              <p class="paper-summary">系统解析节点服务中常见的 IEPL、IPLC 专线与 BGP 中转、普通直连线路的技术差异、成本结构与晚高峰稳定性表现。</p>
+              <div class="paper-meta"><span>发布：2026-12-01</span><span>更新：2026-12-11</span><span>阅读：6 分钟</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/knowledge-line-types-iepl-iplc-bgp.svg" alt="IEPL、IPLC、BGP 中转与直连线路有什么区别？ 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <p>在查看 <a href="../recommendations.html">2027机场推荐</a> 或 <a href="../rankings.html">机场排行</a> 时，经常会看到“IEPL 专线”“IPLC”“三网 BGP 中转”等术语。</p>
+              <h2 id="sec-1">一、四类常见线路的核心原理</h2>
+              <h3 id="sec-1-1">1. 普通直连（Direct）</h3>
+              <p>本地宽带直接连接海外目标机房，晚高峰（20:00–23:00）易受公网国际出口拥塞影响。</p>
+              <h3 id="sec-1-2">2. BGP 中转（Relay）</h3>
+              <p>流量先进入国内多线 BGP 入口机房再转发至海外落地节点，能自动匹配电信、联通、移动较优路由。</p>
+              <h3 id="sec-1-3">3. IPLC 与 IEPL 专线</h3>
+              <p>点对点专享通道，晚高峰丢包率通常低于 0.5%，但带宽成本昂贵，部分专线节点会设置 1.5x–2x 倍率。</p>
+              <h2 id="sec-2">二、常见线路对比表</h2>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>线路类型</th><th>晚高峰稳定性</th><th>延迟抖动</th><th>常见倍率</th><th>适用场景</th></tr></thead>
+                  <tbody>
+                    <tr><td>普通直连</td><td>较差</td><td>较大</td><td>1x</td><td>应急备用</td></tr>
+                    <tr><td>BGP 中转</td><td>较好</td><td>中等</td><td>1x</td><td>日常办公主力</td></tr>
+                    <tr><td>IEPL / IPLC 专线</td><td>极高</td><td>极小</td><td>1x – 2x</td><td>4K 流媒体、远程开发</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <h2 id="sec-3">三、选型核查建议</h2>
+              <p>建议参考 <a href="../reviews/2027-evening-peak-benchmark-methodology.html">晚高峰实测方法</a> 先通过月付验证本地运营商兼容性。</p>
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>公开跨境传输网络架构资料与三网路由实测观察（最近核验：2026-12-11）。
+          
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="kb-020-2027-node-security-checklist.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>2027 节点使用安全自检清单：从客户端下载到日常隐私防护</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回知识库</a>
+              <a href="proxy-protocols-comparison-2027.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>2027 主流传输协议对比：VLESS Reality、Trojan 与 Hysteria2</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc">
+              <h2>本文目录</h2>
+              <ul class="side-list">
+                <li><a href="#sec-1">一、四类常见线路的核心原理</a></li>
+                <li class="sub"><a href="#sec-1-1">1. 普通直连</a></li>
+                <li class="sub"><a href="#sec-1-2">2. BGP 中转</a></li>
+                <li class="sub"><a href="#sec-1-3">3. IPLC 与 IEPL</a></li>
+                <li><a href="#sec-2">二、常见线路对比表</a></li>
+                <li><a href="#sec-3">三、选型核查建议</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回知识库</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

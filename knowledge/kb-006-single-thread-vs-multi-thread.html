@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>单线程测速与多线程测速的区别：为什么跑满千兆依然卡顿？ | 知识库 - 机场节点知识库</title>
+    <meta name="description" content="拆解测速工具中单线程与多线程吞吐量的本质差异，说明网页首屏加载、视频起播与大文件下载各自依赖的带宽指标。" />
+    <meta name="keywords" content="单线程测速,多线程测速,带宽吞吐,晚高峰卡顿,机场测速" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/knowledge/kb-006-single-thread-vs-multi-thread.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "单线程测速与多线程测速的区别：为什么跑满千兆依然卡顿？",
+        "description": "拆解测速工具中单线程与多线程吞吐量的本质差异，说明网页首屏加载、视频起播与大文件下载各自依赖的带宽指标。",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": { "@type": "Organization", "name": "机场节点知识库" }
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="index.html" aria-current="page">知识库</a>
+          <a href="../recommendations.html">机场推荐</a>
+          <a href="../rankings.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../tutorials/index.html">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+        </nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">知识库</a></li><li><a href="../recommendations.html">机场推荐</a></li><li><a href="../rankings.html">机场排行</a></li><li><a href="../search.html">站内搜索</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">知识库</a> / <strong>单线程测速与多线程测速的区别：为什么跑满千兆依然卡顿？</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">知识库 · 测速与指标</span>
+              <h1>单线程测速与多线程测速的区别：为什么跑满千兆依然卡顿？</h1>
+              <p class="paper-summary">拆解测速工具中单线程与多线程吞吐量的本质差异，说明网页首屏加载、视频起播与大文件下载各自依赖的带宽指标。</p>
+              <div class="paper-meta"><span>发布：2026-12-11</span><span>分类：测速与指标</span><span>阅读：5 分钟</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/knowledge-kb-006-single-thread-vs-multi-thread.svg" alt="单线程测速与多线程测速的区别：为什么跑满千兆依然卡顿？ 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <h2 id="sec-1">一、多线程测速的局限性</h2>
+              <p>常规测速网站默认开启 8–16 个并发连接，容易将共享出口的峰值带宽拉高，但在高丢包或高延迟链路上，单个 TCP 连接的窗口拥塞控制仍会导致实际体验卡顿。</p>
+              <h2 id="sec-2">二、单线程速率决定日常流畅度</h2>
+              <p>打开网页、加载 API 接口与播放流媒体视频主要依赖单连接吞吐与首字节响应时间（TTFB）。单线程稳定在 50–100 Mbps 以上即可流畅支撑 4K 播放。</p>
+              <h2 id="sec-3">三、理性看待测速截图</h2>
+              <p>评估 2027机场推荐 方案时，应优先关注 20:00–23:00 晚高峰时段的单线程连续稳定性，而非凌晨空闲期的多线程峰值。</p>
+              <h2 id="sec-4">四、延伸阅读与选型对照</h2>
+              <p>掌握上述基础原理后，可前往 <a href="../recommendations.html">2027机场推荐（15家汇总）</a> 或 <a href="../rankings.html">机场排行评分榜</a> 结合自身宽带环境对比方案，并参考 <a href="../tutorials/clash-mihomo-routing-dns-guide.html">客户端配置教程</a> 完成部署。</p>
+            </div>
+            <aside class="source-strip"><strong>来源与核验：</strong>机场节点知识库编辑整理（最近核验：2026-12-11）。
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="kb-005-tcping-vs-icmp-ping-urltest.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>ICMP Ping、TCPing 与 URL-Test 延迟测速有什么区别？</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回知识库</a>
+              <a href="kb-007-isp-routing-ct-cu-cm.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>电信 163 / CN2 GIA、联通 4837 / 9929 与移动 CMI 线路详解</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc">
+              <h2>本文目录</h2>
+              <ul class="side-list">
+                <li><a href="#sec-1">一、多线程测速的局限性</a></li>
+                <li><a href="#sec-2">二、单线程速率决定日常流畅度</a></li>
+                <li><a href="#sec-3">三、理性看待测速截图</a></li>
+                <li><a href="#sec-4">四、延伸阅读与选型对照</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回知识库</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

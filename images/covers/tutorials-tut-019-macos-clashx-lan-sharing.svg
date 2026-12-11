@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="macOS (ClashX Meta / Mihomo)：局域网共享代理与多设备协同">
+  <defs>
+    <linearGradient id="g_2339b436" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_2339b436)"/>
+  
+        <g opacity="0.24" fill="none" stroke="#a78bfa">
+          <circle cx="672" cy="223" r="176" stroke-width="1.5" stroke-dasharray="6 6"/>
+          <circle cx="672" cy="223" r="131" stroke-width="2"/>
+          <circle cx="672" cy="223" r="35" stroke-width="2.5" stroke="#f472b6"/>
+          <circle cx="672" cy="223" r="8" fill="#a78bfa"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#a78bfa" fill-opacity="0.2" stroke="#a78bfa" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#a78bfa" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">使用教程</text>
+  <text x="44" y="168" fill="#f5f3ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">macOS (ClashX Meta</text>
+  <text x="44" y="214" fill="#f5f3ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700"> / Mihomo)：局域网共享代…</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#ddd6fe" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#ddd6fe" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">tutorials-tut-019-macos-clashx-lan-sharing</text>
+</svg>

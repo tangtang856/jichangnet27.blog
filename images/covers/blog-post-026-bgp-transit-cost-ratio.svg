@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="BGP 三网中转与路由优化：性价比与流量配额评估">
+  <defs>
+    <linearGradient id="g_c0af2407" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_c0af2407)"/>
+  
+        <g opacity="0.28" stroke="#2dd4bf" stroke-width="2" fill="none">
+          <line x1="560" y1="83" x2="670" y2="153" />
+          <line x1="670" y1="153" x2="730" y2="78" />
+          <line x1="670" y1="153" x2="610" y2="263" />
+          <line x1="610" y1="263" x2="735" y2="347" />
+          <circle cx="560" cy="83" r="10" fill="#2dd4bf" />
+          <circle cx="670" cy="153" r="14" fill="#38bdf8" />
+          <circle cx="730" cy="78" r="8" fill="#2dd4bf" />
+          <circle cx="610" cy="263" r="11" fill="#2dd4bf" />
+          <circle cx="735" cy="347" r="9" fill="#38bdf8" />
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#2dd4bf" fill-opacity="0.2" stroke="#2dd4bf" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#2dd4bf" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">BGP 三网中转与路由优化：性价比与</text>
+  <text x="44" y="214" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">流量配额评估</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#cbd5e1" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#cbd5e1" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-026-bgp-transit-cost-ratio</text>
+</svg>

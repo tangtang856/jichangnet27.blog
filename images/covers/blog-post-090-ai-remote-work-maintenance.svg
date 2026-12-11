@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="AI 工具与海外办公稳定性：进阶选型与长期维护清单">
+  <defs>
+    <linearGradient id="g_272b6174" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_272b6174)"/>
+  
+        <g opacity="0.28">
+          <rect x="520" y="177" width="32" height="163" rx="6" fill="#7dd3fc"/>
+          <rect x="570" y="198" width="32" height="142" rx="6" fill="#38bdf8"/>
+          <rect x="620" y="97" width="32" height="243" rx="6" fill="#7dd3fc"/>
+          <rect x="670" y="218" width="32" height="122" rx="6" fill="#38bdf8"/>
+          <rect x="720" y="148" width="32" height="192" rx="6" fill="#7dd3fc"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#7dd3fc" fill-opacity="0.2" stroke="#7dd3fc" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#f0f9ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">AI 工具与海外办公稳定性：进阶选型</text>
+  <text x="44" y="214" fill="#f0f9ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">与长期维护清单</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#bae6fd" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#bae6fd" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-090-ai-remote-work-maintenance</text>
+</svg>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clash / Mihomo 核心分流规则与 DNS 防泄露基础配置教程 | 使用教程 - 机场节点知识库</title>
+    <meta name="description" content="手把手说明如何正确导入机场订阅、配置国内外分流规则、开启 Fake-IP 或 Redir-Host DNS 防泄露，以及常见连通性排错步骤。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://jichangce27.blog/tutorials/clash-mihomo-routing-dns-guide.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+    <header class="masthead">
+      <div class="wrap masthead-bar">
+        <a href="../index.html" class="brand-logo"><span class="logo-badge">27</span><span>机场节点知识库</span></a>
+        <nav class="nav-pills" aria-label="主导航"><a href="../index.html">首页</a><a href="../knowledge/index.html">知识库</a><a href="../recommendations.html">机场推荐</a><a href="../rankings.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="index.html" aria-current="page">使用教程</a><a href="../blog/index.html">博客文章</a></nav>
+        <div class="nav-tools"><button type="button" class="tool-contact" id="contact-modal-btn" aria-expanded="false">联络我们</button><a href="../search.html" class="tool-search">&#8981; 搜索</a><button type="button" class="burger-btn" id="burger-toggle" aria-expanded="false" aria-controls="mobile-drawer">菜单</button></div>
+      </div>
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航"><ul><li><a href="../index.html">首页</a></li><li><a href="index.html" aria-current="page">使用教程</a></li></ul></nav>
+    </header>
+    <main id="main-content">
+      <div class="wrap">
+        <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">使用教程</a> / <strong>Mihomo 分流与 DNS 防泄露</strong></div>
+        <div class="split-view">
+          <article class="paper">
+            <header class="paper-head">
+              <span class="pill">使用教程 · 入门</span>
+              <h1>Clash / Mihomo 核心分流规则与 DNS 防泄露基础配置教程</h1>
+              <p class="paper-summary">手把手说明如何正确导入机场订阅、配置国内外分流规则、开启 Fake-IP 或 Redir-Host DNS 防泄露，以及常见连通性排错步骤。</p>
+              <div class="paper-meta"><span>发布：2026-12-06</span><span>更新：2026-12-11</span><span>平台：Windows / macOS / Android</span></div>
+            </header>
+            <figure class="paper-cover"><img src="../images/covers/tutorials-clash-mihomo-routing-dns-guide.svg" alt="Clash / Mihomo 核心分流规则与 DNS 防泄露基础配置教程 专属配图" width="800" height="450" loading="lazy" /></figure>
+            <div class="prose">
+              <h2 id="sec-1">一、导入订阅前的准备</h2>
+              <ol>
+                <li>复制 <strong>Clash / Mihomo 专用订阅链接</strong>，注意保管订阅 Token。</li>
+                <li>确认系统时间准确（误差超过 60 秒可能导致 TLS/Reality 握手失败）。</li>
+              </ol>
+              <h2 id="sec-2">二、DNS 防泄露基础示例</h2>
+              <pre><code>dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  fallback:
+    - https://dns.google/dns-query
+    - https://cloudflare-dns.com/dns-query</code></pre>
+              <h2 id="sec-3">三、常见故障排查顺序</h2>
+              <p>先核对系统时间与订阅更新，再检查浏览器自带 DoH 设置；若为线路拥塞，可对比 <a href="../rankings.html">机场排行</a> 与 <a href="../recommendations.html">2027机场推荐</a>。</p>
+            </div>
+          
+            <nav class="article-pager" aria-label="文章翻页导航">
+              <a href="tut-080-browser-terminal-backup-restore.html" class="pager-link">
+                <span>← 上一篇</span>
+                <strong>浏览器与终端代理 (Git / CLI)：配置文件本地备份与规则迁移恢复</strong>
+              </a>
+              <a href="index.html" class="pager-home">返回使用教程</a>
+              <a href="tut-001-windows-mihomo-import-subscription.html" class="pager-link pager-next">
+                <span>下一篇 →</span>
+                <strong>Windows (Clash Verge / Mihomo)：订阅链接导入与定时更新设置</strong>
+              </a>
+            </nav>
+          </article>
+          <aside class="side-stack">
+            <section class="side-panel sticky-toc"><h2>本文目录</h2><ul class="side-list"><li><a href="#sec-1">一、导入订阅前的准备</a></li><li><a href="#sec-2">二、DNS 防泄露基础示例</a></li><li><a href="#sec-3">三、常见故障排查顺序</a></li></ul></section>
+          
+            <section class="side-panel internal-links-panel">
+              <h2>站内核心导航</h2>
+              <ul class="side-list">
+                <li><a href="../recommendations.html">2027机场推荐（15家汇总）</a></li>
+                <li><a href="../rankings.html">机场排行评分榜</a></li>
+                <li><a href="../reviews/index.html">15家品牌深度测评</a></li>
+                <li><a href="../knowledge/line-types-iepl-iplc-bgp.html">IEPL / IPLC / BGP 线路区别</a></li>
+                <li><a href="../tutorials/clash-mihomo-routing-dns-guide.html">Mihomo 分流与 DNS 防泄露</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-foot"><div class="wrap"><div class="foot-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><span><a href="index.html" style="color:#cbd5e1;">返回教程</a></span></div></div></footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

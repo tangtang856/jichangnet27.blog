@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="订阅安全与双线容灾备份：2027 阶段演进与趋势">
+  <defs>
+    <linearGradient id="g_d2704231" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_d2704231)"/>
+  
+        <g opacity="0.28" fill="#e879f9">
+          <circle cx="487" cy="110" r="6"/><circle cx="537" cy="110" r="4"/><circle cx="587" cy="110" r="8" fill="#c084fc"/><circle cx="637" cy="110" r="5"/>
+          <circle cx="487" cy="170" r="4"/><circle cx="537" cy="170" r="9" fill="#c084fc"/><circle cx="587" cy="170" r="5"/><circle cx="637" cy="170" r="7"/>
+          <circle cx="487" cy="230" r="7"/><circle cx="537" cy="230" r="5"/><circle cx="587" cy="230" r="6"/><circle cx="637" cy="230" r="9" fill="#c084fc"/>
+          <circle cx="487" cy="290" r="5"/><circle cx="537" cy="290" r="7"/><circle cx="587" cy="290" r="4"/><circle cx="637" cy="290" r="6"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#e879f9" fill-opacity="0.2" stroke="#e879f9" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#e879f9" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#faf5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">订阅安全与双线容灾备份：2027 阶</text>
+  <text x="44" y="214" fill="#faf5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">段演进与趋势</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#e879f9" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#e9d5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#e9d5ff" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-102-sub-backup-trends-2027</text>
+</svg>

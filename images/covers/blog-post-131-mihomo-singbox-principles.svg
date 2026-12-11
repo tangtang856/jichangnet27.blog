@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Mihomo 与 sing-box 核心演进：核心原理与底层机制">
+  <defs>
+    <linearGradient id="g_8f8078d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_8f8078d)"/>
+  
+        <g opacity="0.26">
+          <rect x="500" y="116" width="250" height="190" rx="12" fill="none" stroke="#e879f9" stroke-width="2"/>
+          <circle cx="522" cy="138" r="5" fill="#e879f9"/>
+          <circle cx="540" cy="138" r="5" fill="#c084fc"/>
+          <rect x="520" y="166" width="168" height="10" rx="5" fill="#e879f9"/>
+          <rect x="520" y="193" width="132" height="10" rx="5" fill="#c084fc"/>
+          <rect x="520" y="220" width="148" height="10" rx="5" fill="#e879f9"/>
+          <rect x="520" y="247" width="112" height="10" rx="5" fill="#c084fc"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#e879f9" fill-opacity="0.2" stroke="#e879f9" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#e879f9" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="44" y="168" fill="#faf5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">Mihomo 与 sing-box </text>
+  <text x="44" y="214" fill="#faf5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">核心演进：核心原理与底层机制</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#e879f9" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#e9d5ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#e9d5ff" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">blog-post-131-mihomo-singbox-principles</text>
+</svg>

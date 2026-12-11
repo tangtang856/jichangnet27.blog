@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="GeoSite 与 GeoIP 分流规则数据库原理解析与更新策略">
+  <defs>
+    <linearGradient id="g_5fb08147" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_5fb08147)"/>
+  
+        <g opacity="0.32" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="490,296 540,264 590,261 645,184 700,196 755,149" stroke="#f59e0b" stroke-width="4"/>
+          <polyline points="490,331 550,314 610,301 665,249 720,246 755,209" stroke="#fb923c" stroke-width="2.5" stroke-dasharray="5 5"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#f59e0b" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">知识库</text>
+  <text x="44" y="168" fill="#fafafa" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">GeoSite 与 GeoIP 分流</text>
+  <text x="44" y="214" fill="#fafafa" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">规则数据库原理解析与更新策略</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#d4d4d8" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#d4d4d8" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">knowledge-kb-010-geosite-geoip-rules</text>
+</svg>

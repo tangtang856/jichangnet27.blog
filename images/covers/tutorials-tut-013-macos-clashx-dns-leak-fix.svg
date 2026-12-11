@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="macOS (ClashX Meta / Mihomo)：Fake-IP 与 DNS 防泄露基础配置">
+  <defs>
+    <linearGradient id="g_ab291dad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_ab291dad)"/>
+  
+        <g opacity="0.28" fill="#93c5fd">
+          <circle cx="505" cy="110" r="6"/><circle cx="555" cy="110" r="4"/><circle cx="605" cy="110" r="8" fill="#22d3ee"/><circle cx="655" cy="110" r="5"/>
+          <circle cx="505" cy="170" r="4"/><circle cx="555" cy="170" r="9" fill="#22d3ee"/><circle cx="605" cy="170" r="5"/><circle cx="655" cy="170" r="7"/>
+          <circle cx="505" cy="230" r="7"/><circle cx="555" cy="230" r="5"/><circle cx="605" cy="230" r="6"/><circle cx="655" cy="230" r="9" fill="#22d3ee"/>
+          <circle cx="505" cy="290" r="5"/><circle cx="555" cy="290" r="7"/><circle cx="605" cy="290" r="4"/><circle cx="655" cy="290" r="6"/>
+        </g>
+  <rect x="44" y="48" width="150" height="34" rx="17" fill="#93c5fd" fill-opacity="0.2" stroke="#93c5fd" stroke-opacity="0.6"/>
+  <text x="119" y="70" text-anchor="middle" fill="#93c5fd" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">使用教程</text>
+  <text x="44" y="168" fill="#eff6ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">macOS (ClashX Meta</text>
+  <text x="44" y="214" fill="#eff6ff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700"> / Mihomo)：Fake-I…</text>
+  <line x1="44" y1="265" x2="260" y2="265" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+  <text x="44" y="315" fill="#bfdbfe" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="16">jichangce27.blog · 机场节点知识库</text>
+  <text x="44" y="346" fill="#bfdbfe" opacity="0.78" font-family="ui-monospace,Consolas,monospace" font-size="13">tutorials-tut-013-macos-clashx-dns-leak-fix</text>
+</svg>
