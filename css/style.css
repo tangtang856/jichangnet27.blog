@@ -894,7 +894,7 @@ main {
 
 /* Tables & Callouts */
 .table-wrap {
-  overflow-x: auto;
+  overflow: visible !important;
   margin: 1.15rem 0;
   border: 1px solid var(--line);
   border-radius: var(--radius);
